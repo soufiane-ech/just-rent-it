@@ -21,7 +21,24 @@ const OWNER_PASSWORD = process.env.LOCAL_PG_OWNER_PASSWORD ?? "local-owner-dev-o
 const APP_PASSWORD = process.env.LOCAL_PG_APP_PASSWORD ?? "local-app-dev-only";
 const dataDir = path.resolve(".local/pg");
 
+/** True when something already accepts TCP connections on the port (e.g. a cluster left running). */
+async function portInUse(port: number): Promise<boolean> {
+  const net = await import("node:net");
+  return new Promise((resolve) => {
+    const socket = net.connect({ host: "127.0.0.1", port }, () => {
+      socket.end();
+      resolve(true);
+    });
+    socket.on("error", () => resolve(false));
+  });
+}
+
 async function main() {
+  if (await portInUse(PORT)) {
+    console.log(`Port ${PORT} is already in use: the local PostgreSQL is probably already running.`);
+    console.log("Nothing to do. If it is another program, set LOCAL_PG_PORT and update .env.local.");
+    return;
+  }
   const firstRun = !fs.existsSync(path.join(dataDir, "PG_VERSION"));
   const pg = new EmbeddedPostgres({
     databaseDir: dataDir,
@@ -106,6 +123,7 @@ async function main() {
 }
 
 main().catch((err) => {
-  console.error(err);
+  console.error("Could not start the local PostgreSQL:", err instanceof Error ? err.message : err);
+  console.error(`Check that port ${PORT} is free and that .local/pg is not locked by another process.`);
   process.exit(1);
 });

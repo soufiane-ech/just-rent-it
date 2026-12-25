@@ -1,0 +1,61 @@
+# Continuous integration: lint, typecheck, unit + integration tests on a real PostgreSQL 17,
+# production build. E2E tests (Playwright) need a seeded server and run locally — see docs/TESTING.md.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: ci-superuser-password
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      # CI-only throwaway values (the database lives only for this job). Not real secrets.
+      APP_URL: http://localhost:3000
+      BETTER_AUTH_SECRET: ci-only-better-auth-secret-0123456789abcdef0123456789
+      FILE_SIGNING_SECRET: ci-only-file-signing-secret-0123456789abcdef012345
+      ANALYTICS_SALT: ci-only-analytics-salt
+      CRON_SECRET: ci-only-cron-secret
+      STORAGE_DRIVER: local
+      STORAGE_LOCAL_DIR: ./storage
+      TEST_DATABASE_URL: postgres://jri_app:ci-app-password-0000@127.0.0.1:5432/jri_test
+      TEST_DATABASE_MIGRATION_URL: postgres://jri_owner:ci-owner-password-000@127.0.0.1:5432/jri_test
+      DATABASE_URL: postgres://jri_app:ci-app-password-0000@127.0.0.1:5432/jri_test
+      DATABASE_MIGRATION_URL: postgres://jri_owner:ci-owner-password-000@127.0.0.1:5432/jri_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Bootstrap database
+        run: npm run db:bootstrap
+        env:
+          BOOTSTRAP_SUPERUSER_URL: postgres://postgres:ci-superuser-password@127.0.0.1:5432/postgres
+          BOOTSTRAP_DB: jri_test
+          JRI_OWNER_PASSWORD: ci-owner-password-000
+          JRI_APP_PASSWORD: ci-app-password-0000
+      - run: npm run db:migrate -- --test
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run test
+      - run: npm run build

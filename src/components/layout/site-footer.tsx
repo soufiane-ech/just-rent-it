@@ -21,7 +21,7 @@ export async function SiteFooter() {
         <nav aria-labelledby="footer-categories">
           <h2 id="footer-categories" className="mb-4 text-sm font-bold uppercase tracking-wide text-white/60">{t("categories")}</h2>
           <ul className={col}>
-            {tree.slice(0, 6).map((c) => (
+            {tree.slice(0, 8).map((c) => (
               <li key={c.id}>
                 <Link href={`/categories/${c.slug}`} className={link}>{pickLocalized(c, "name", locale)}</Link>
               </li>

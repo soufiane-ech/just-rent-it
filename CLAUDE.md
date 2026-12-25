@@ -15,6 +15,10 @@ Better Auth (email/password + TOTP 2FA, optional Google) · next-intl · Tailwin
 - `npm run dev` · `npm run build` · `npm run lint` · `npm run typecheck`
 - `npm run test` (unit + integration on `jri_test`) · `npm run test:e2e` (Playwright)
 - `npm run admin:grant -- <email>` — the ONLY way to create an administrator
+- `npm run db:reset:dev -- --yes` — empty the LOCAL dev database · `npm run db:bootstrap` — roles + DB on a real server
+- `npm start` — run the standalone production build (`scripts/start-standalone.mjs`)
+- CLI scripts importing server modules run with `tsx --tsconfig tsconfig.scripts.json` (stubs `server-only`)
+- E2E setup and the local-testing switches (`JRI_ALLOW_HTTP`, `JRI_ALLOW_DEV_MAIL`): docs/TESTING.md
 
 ## Rules (non-negotiable)
 - Code, docs, commits in English. Talk to the founders in French.
@@ -30,4 +34,5 @@ Better Auth (email/password + TOTP 2FA, optional Google) · next-intl · Tailwin
 - Schema changes: edit `src/server/db/schema/*`, run `npx drizzle-kit generate --name <x>`; custom SQL
   (triggers, RLS) in `drizzle/*_custom.sql` style migrations. Never hand-edit production schemas.
 - Never commit `.env*` files, never log secrets/tokens/message bodies, no fake data in production.
+- Never pass component references (e.g. lucide icons) from server to client components: pass elements.
 - Keep `docs/PROGRESS.md` up to date after each milestone.

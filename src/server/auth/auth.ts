@@ -116,7 +116,10 @@ export const auth = betterAuth({
     cookiePrefix: "jri",
     useSecureCookies: isProd,
     defaultCookieAttributes: { httpOnly: true, sameSite: "lax", secure: isProd },
-    ipAddress: { ipAddressHeaders: ["x-forwarded-for", "x-real-ip"] },
+    // Only X-Real-IP: the reverse proxy overwrites it with the TCP peer address. The first
+    // X-Forwarded-For entry is client-controlled and would let attackers rotate fake IPs to
+    // escape the per-IP auth rate limits.
+    ipAddress: { ipAddressHeaders: ["x-real-ip"] },
   },
   databaseHooks: {
     user: {

@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     applicationName: "Just Rent It",
     openGraph: { siteName: "Just Rent It", type: "website", locale: locale === "ar" ? "ar_MA" : locale === "en" ? "en_GB" : "fr_MA" },
     twitter: { card: "summary_large_image" },
-    icons: { icon: "/icon.svg" },
+    icons: { icon: "/icon.png", apple: "/apple-icon.png" },
     formatDetection: { telephone: false },
   };
 }

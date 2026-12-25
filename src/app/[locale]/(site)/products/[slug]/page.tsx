@@ -153,7 +153,7 @@ export default async function ProductPage({ params }: Params) {
                 {product.condition ? <span>{t("conditionLabel")}: {t(`condition.${product.condition}`)}</span> : null}
               </p>
             </div>
-            {!isOwnBusiness ? <FavoriteButton productId={product.id} initial={favs.has(product.id)} /> : null}
+            {!isOwnBusiness ? <FavoriteButton productId={product.id} initial={favs.has(product.id)} className="relative" /> : null}
           </div>
 
           {product.description ? (

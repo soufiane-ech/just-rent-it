@@ -1,5 +1,6 @@
 import { ArrowRight, CalendarCheck, MessageSquare, Search, ShieldCheck } from "lucide-react";
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CategoryIcon } from "@/components/category-icon";
 import { ProductCard, ProductGrid } from "@/components/product/product-card";
@@ -36,6 +37,7 @@ export default async function HomePage({ params }: Props) {
     getViewer(),
   ]);
   const favorites = await favoriteIdsAmong(viewer, latest.map((p) => p.id));
+  const homeCategories = tree.slice(0, 12);
   const field = "h-12 w-full rounded-md border border-sand-300 bg-white px-3 text-[0.95rem] focus:border-ink-700 focus:outline-none focus:ring-2 focus:ring-ink-700/20";
 
   return (
@@ -94,9 +96,14 @@ export default async function HomePage({ params }: Props) {
             <ArrowRight className="rtl-flip h-4 w-4" aria-hidden />
           </Link>
         </div>
-        <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-          {tree.slice(0, 12).map((c) => (
-            <li key={c.id}>
+        {/* Balanced, centred rows whatever the number of categories: one row on desktop up to 8
+            (two equal rows above), 4 + n centred on tablets, 2 per row on phones. */}
+        <ul
+          className="mt-6 flex flex-wrap justify-center gap-3 lg:grid lg:grid-cols-[repeat(var(--cat-cols),minmax(0,1fr))]"
+          style={{ "--cat-cols": homeCategories.length <= 8 ? homeCategories.length : Math.ceil(homeCategories.length / 2) } as CSSProperties}
+        >
+          {homeCategories.map((c) => (
+            <li key={c.id} className="w-[calc(50%-0.375rem)] sm:w-[calc(33.333%-0.5rem)] md:w-[calc(25%-0.5625rem)] lg:w-auto">
               <Link href={`/categories/${c.slug}`} className="flex h-full flex-col items-center gap-3 rounded-lg border border-sand-300 bg-white px-3 py-5 text-center text-sm font-semibold shadow-card transition hover:border-ink-700">
                 <span className="grid h-12 w-12 place-items-center rounded-full bg-ink-50 text-ink-800">
                   <CategoryIcon name={c.icon} className="h-6 w-6" />

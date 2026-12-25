@@ -23,9 +23,10 @@ export default async function CategoriesPage({ params }: Props) {
     <div className="container-page py-8 sm:py-12">
       <h1 className="text-2xl font-bold sm:text-3xl">{t("title")}</h1>
       <p className="mt-1 text-text-muted">{t("subtitle")}</p>
-      <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {/* Centred wrapping rows: an incomplete last row stays centred (e.g. 4 + 3), never 6 + 1. */}
+      <ul className="mt-8 flex flex-wrap justify-center gap-4">
         {tree.map((c) => (
-          <li key={c.id} className="rounded-lg border border-sand-300 bg-white p-5 shadow-card">
+          <li key={c.id} className="w-full rounded-lg border border-sand-300 bg-white p-5 shadow-card sm:w-[calc(50%-0.5rem)] lg:w-[calc(25%-0.75rem)]">
             <Link href={`/categories/${c.slug}`} className="flex items-center gap-3 font-semibold hover:underline">
               <span className="grid h-10 w-10 place-items-center rounded-md bg-ink-50 text-ink-800">
                 <CategoryIcon name={c.icon} className="h-5 w-5" />
