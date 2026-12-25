@@ -1,0 +1,2002 @@
+{
+  "meta": {
+    "defaultTitle": "Just Rent It — Location de matériel et d’équipements au Maroc",
+    "defaultDescription": "Trouvez et louez du matériel auprès d’entreprises de location vérifiées au Maroc : outils, événementiel, BTP, audiovisuel et plus encore. Demandes de réservation et devis en ligne."
+  },
+  "common": {
+    "skipToContent": "Aller au contenu principal",
+    "changeLanguage": "Changer de langue",
+    "pagination": "Pagination",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "reason": "Motif",
+    "optional": "facultatif"
+  },
+  "nav": {
+    "home": "Accueil",
+    "primary": "Navigation principale",
+    "explore": "Explorer",
+    "categories": "Catégories",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "favorites": "Favoris",
+    "myAccount": "Mon compte",
+    "proDashboard": "Espace professionnel",
+    "admin": "Administration",
+    "signIn": "Se connecter",
+    "signUp": "Créer un compte",
+    "listEquipment": "Proposer du matériel",
+    "howItWorks": "Comment ça marche",
+    "accountMenu": "Menu du compte",
+    "myRequests": "Mes demandes",
+    "myReservations": "Mes réservations",
+    "signOut": "Se déconnecter",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "menu": "Menu",
+    "menuDescription": "Navigation du site",
+    "messagesWithCount": "{count, plural, =0 {Messages} one {Messages, # non lu} other {Messages, # non lus}}",
+    "notificationsWithCount": "{count, plural, =0 {Notifications} one {Notifications, # non lue} other {Notifications, # non lues}}"
+  },
+  "footer": {
+    "tagline": "La place de marché de la location de matériel au Maroc.",
+    "explore": "Explorer",
+    "categories": "Catégories",
+    "howItWorks": "Comment ça marche",
+    "platform": "Plateforme",
+    "forBusinesses": "Pour les loueurs",
+    "legal": "Informations légales",
+    "terms": "Conditions générales d’utilisation",
+    "proTerms": "Conditions professionnelles",
+    "privacy": "Politique de confidentialité",
+    "cookies": "Cookies",
+    "acceptableUse": "Règles d’utilisation",
+    "reportContent": "Signaler un contenu",
+    "intermediary": "Just Rent It met en relation clients et entreprises de location. Les contrats de location, les paiements et les cautions sont conclus directement avec l’entreprise.",
+    "rights": "Tous droits réservés."
+  },
+  "search": {
+    "title": "Rechercher du matériel",
+    "subtitle": "Comparez les offres des entreprises de location approuvées.",
+    "metaDescription": "Recherchez du matériel à louer au Maroc par catégorie, ville, prix et disponibilité.",
+    "keywordLabel": "Que cherchez-vous ?",
+    "keywordPlaceholder": "Ex. bétonnière, sono, tente…",
+    "filters": "Filtres",
+    "category": "Catégorie",
+    "allCategories": "Toutes les catégories",
+    "allIn": "Tout « {name} »",
+    "city": "Ville",
+    "allCities": "Toutes les villes",
+    "dates": "Dates",
+    "start": "Début",
+    "end": "Fin",
+    "timezoneNote": "Heure du Maroc (Africa/Casablanca).",
+    "quantity": "Quantité",
+    "onlyAvailable": "Uniquement disponible sur ces dates",
+    "price": "Prix",
+    "priceUnit": "Unité de prix",
+    "anyUnit": "Toutes unités",
+    "perHour": "Par heure",
+    "perDay": "Par jour",
+    "perWeek": "Par semaine",
+    "minPrice": "Prix min. (MAD)",
+    "maxPrice": "Prix max. (MAD)",
+    "characteristics": "Caractéristiques",
+    "any": "Indifférent",
+    "condition": "État",
+    "conditions": {
+      "new": "Neuf",
+      "like_new": "Comme neuf",
+      "good": "Bon état",
+      "fair": "État correct"
+    },
+    "verifiedOnly": "Entreprises vérifiées uniquement",
+    "minRating": "Note minimale",
+    "anyRating": "Toutes les notes",
+    "ratingAtLeast": "{value} étoiles et plus",
+    "sort": "Trier par",
+    "sorts": {
+      "relevance": "Pertinence",
+      "price_asc": "Prix croissant",
+      "price_desc": "Prix décroissant",
+      "rating": "Mieux notés",
+      "newest": "Plus récents"
+    },
+    "apply": "Appliquer",
+    "reset": "Réinitialiser",
+    "resultCount": "{count, plural, =0 {Aucun résultat} one {# résultat} other {# résultats}}",
+    "resultsFor": "Résultats pour « {q} »",
+    "emptyTitle": "Aucune annonce ne correspond à votre recherche",
+    "emptyBody": "Essayez d’élargir vos critères : autre ville, autres dates ou moins de filtres.",
+    "dateErrors": {
+      "invalid_dates": "Les dates saisies ne sont pas valides.",
+      "end_before_start": "La date de fin doit être postérieure à la date de début.",
+      "start_in_past": "La date de début est déjà passée.",
+      "too_long": "La durée maximale d’une location est d’un an.",
+      "too_far_ahead": "Les réservations sont possibles jusqu’à 2 ans à l’avance.",
+      "below_minimum": "Cette durée est inférieure au minimum de location."
+    }
+  },
+  "auth": {
+    "signInTitle": "Connexion",
+    "signInSubtitle": "Accédez à vos demandes, réservations et messages.",
+    "signUpTitle": "Créer un compte",
+    "signUpSubtitle": "Gratuit. Demandez des réservations et des devis en quelques clics.",
+    "signUpProTitle": "Créer un compte professionnel",
+    "signUpProSubtitle": "Publiez votre matériel et recevez des demandes de clients au Maroc.",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "passwordHint": "Au moins 10 caractères. Évitez les mots de passe déjà utilisés ailleurs.",
+    "confirmPassword": "Confirmer le mot de passe",
+    "currentPassword": "Mot de passe actuel",
+    "newPassword": "Nouveau mot de passe",
+    "fullName": "Nom complet",
+    "contactName": "Nom de la personne de contact",
+    "accountTypeLabel": "Type de compte",
+    "accountTypeRequired": "Choisissez un type de compte.",
+    "accountType": {
+      "customer": "Client",
+      "customerHint": "Je veux louer du matériel.",
+      "professional": "Professionnel",
+      "professionalHint": "Je suis une entreprise de location et je veux publier du matériel."
+    },
+    "acceptTerms": "J’accepte les <terms>conditions générales</terms> et la <privacy>politique de confidentialité</privacy>.",
+    "createAccount": "Créer mon compte",
+    "signIn": "Se connecter",
+    "signingIn": "Connexion…",
+    "forgotPassword": "Mot de passe oublié ?",
+    "noAccount": "Pas encore de compte ?",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "or": "ou",
+    "continueWithGoogle": "Continuer avec Google",
+    "oauthError": "La connexion avec Google n’a pas abouti. Réessayez ou utilisez votre e-mail.",
+    "resetDone": "Votre mot de passe a été modifié. Vous pouvez vous connecter.",
+    "emailVerified": "Votre adresse e-mail est confirmée. Vous pouvez vous connecter.",
+    "checkEmailTitle": "Vérifiez votre boîte de réception",
+    "checkEmailBody": "Si l’adresse est valide, vous allez recevoir un lien de confirmation. Il est valable 24 heures. Pensez à vérifier vos courriers indésirables.",
+    "resendVerification": "Renvoyer l’e-mail de confirmation",
+    "resendLabel": "Adresse e-mail du compte",
+    "forgotTitle": "Mot de passe oublié",
+    "forgotSubtitle": "Saisissez votre adresse e-mail : si un compte existe, nous vous enverrons un lien de réinitialisation.",
+    "sendResetLink": "Envoyer le lien",
+    "backToSignIn": "Retour à la connexion",
+    "resetTitle": "Nouveau mot de passe",
+    "resetSubtitle": "Choisissez un nouveau mot de passe pour votre compte.",
+    "resetPassword": "Enregistrer le mot de passe",
+    "resetInvalid": "Ce lien de réinitialisation est invalide ou a expiré.",
+    "requestNewLink": "Demander un nouveau lien",
+    "twoFactorTitle": "Vérification en deux étapes",
+    "twoFactorSubtitle": "Saisissez le code à 6 chiffres affiché par votre application d’authentification.",
+    "totpCode": "Code de vérification",
+    "totpHint": "Le code change toutes les 30 secondes.",
+    "backupCode": "Code de secours",
+    "backupHint": "Chaque code de secours ne peut être utilisé qu’une seule fois.",
+    "useBackupCode": "Utiliser un code de secours",
+    "useAuthenticator": "Utiliser l’application d’authentification",
+    "trustDevice": "Faire confiance à cet appareil pendant 30 jours",
+    "trustDeviceHint": "Ne cochez pas cette case sur un ordinateur partagé.",
+    "verify": "Vérifier",
+    "verifiedTitle": "Adresse e-mail confirmée",
+    "verifiedBody": "Merci ! Votre compte est actif.",
+    "verifyFailedTitle": "Lien de confirmation invalide",
+    "verifyFailedBody": "Ce lien est invalide ou a expiré. Demandez un nouvel e-mail de confirmation.",
+    "continueOnboarding": "Configurer mon entreprise",
+    "startExploring": "Explorer le matériel",
+    "changePassword": "Modifier le mot de passe",
+    "startTwoFactor": "Activer la vérification en deux étapes",
+    "confirmWithPassword": "Confirmez avec votre mot de passe",
+    "setupStep1": "1. Scannez ce QR code avec une application d’authentification (Google Authenticator, Microsoft Authenticator, Aegis…).",
+    "setupStep2": "2. Conservez vos codes de secours en lieu sûr.",
+    "setupStep3": "3. Saisissez le code affiché par l’application pour terminer l’activation.",
+    "qrAlt": "QR code de configuration de l’authentification en deux étapes",
+    "manualKey": "Clé à saisir manuellement",
+    "backupCodesTitle": "Codes de secours",
+    "backupCodesBody": "Ils vous permettent de vous connecter si vous perdez votre téléphone. Ils ne seront plus affichés.",
+    "copyCodes": "Copier les codes",
+    "copied": "Copié",
+    "activateTwoFactor": "Activer",
+    "disableTwoFactor": "Désactiver la vérification en deux étapes"
+  },
+  "errors": {
+    "unauthenticated": "Veuillez vous connecter pour continuer.",
+    "forbidden": "Vous n’avez pas l’autorisation d’effectuer cette action.",
+    "not_found": "Élément introuvable ou indisponible.",
+    "validation": "Certains champs sont invalides. Vérifiez le formulaire.",
+    "rate_limited": "Trop de tentatives. Patientez quelques minutes avant de réessayer.",
+    "conflict": "Cet élément a été modifié entre-temps. Actualisez la page et réessayez.",
+    "invalid_transition": "Cette action n’est plus possible dans l’état actuel.",
+    "insufficient_stock": "La quantité demandée n’est plus disponible sur cette période.",
+    "capacity_below_allocations": "Impossible : la quantité serait inférieure aux réservations déjà confirmées.",
+    "business_not_approved": "Votre entreprise doit être approuvée pour effectuer cette action.",
+    "business_suspended": "Votre entreprise est suspendue. Contactez le support.",
+    "own_product": "Vous ne pouvez pas louer votre propre matériel.",
+    "quote_expired": "Ce devis a expiré.",
+    "request_closed": "Cette demande est clôturée.",
+    "not_eligible": "Vous n’êtes pas éligible pour cette action.",
+    "already_reviewed": "Vous avez déjà laissé un avis pour cette réservation.",
+    "already_reported": "Vous avez déjà signalé cet élément. Notre équipe l’examine.",
+    "file_invalid": "Format de fichier non accepté.",
+    "file_too_large": "Le fichier est trop volumineux.",
+    "too_many_files": "Nombre maximal de fichiers atteint.",
+    "active_reservations": "Action impossible tant que des réservations sont en cours ou à venir.",
+    "reauth_failed": "Mot de passe incorrect.",
+    "two_factor_required": "La vérification en deux étapes est obligatoire pour cette action.",
+    "invalid_credentials": "Adresse e-mail ou mot de passe incorrect.",
+    "email_not_verified": "Confirmez d’abord votre adresse e-mail. Un nouveau lien peut vous être envoyé.",
+    "account_unavailable": "Ce compte n’est pas disponible.",
+    "invalid_code": "Code invalide.",
+    "too_many_attempts": "Trop de tentatives. Reconnectez-vous.",
+    "two_factor_expired": "La session de vérification a expiré. Reconnectez-vous.",
+    "invalid_password": "Mot de passe incorrect.",
+    "invalid_token": "Ce lien est invalide ou a expiré.",
+    "password_weak": "Ce mot de passe est trop faible.",
+    "unexpected": "Une erreur inattendue s’est produite. Réessayez."
+  },
+  "success": {
+    "saved": "Modifications enregistrées.",
+    "signUpCheckEmail": "Compte créé. Consultez votre e-mail pour confirmer votre adresse.",
+    "verificationSent": "Si un compte non confirmé existe pour cette adresse, un nouvel e-mail a été envoyé.",
+    "resetEmailSent": "Si un compte existe pour cette adresse, un e-mail de réinitialisation a été envoyé.",
+    "passwordChanged": "Mot de passe modifié. Vos autres sessions ont été déconnectées.",
+    "twoFactorEnabled": "Vérification en deux étapes activée.",
+    "twoFactorDisabled": "Vérification en deux étapes désactivée.",
+    "sessionsRevoked": "Les autres sessions ont été déconnectées.",
+    "profileSaved": "Profil enregistré.",
+    "preferencesSaved": "Préférences enregistrées.",
+    "requestCancelled": "Demande annulée.",
+    "quoteDeclined": "Devis refusé.",
+    "reservationCancelled": "Réservation annulée.",
+    "reviewPublished": "Merci ! Votre avis est publié.",
+    "reportSent": "Signalement envoyé. Merci.",
+    "businessSaved": "Profil de l’entreprise enregistré.",
+    "businessSubmitted": "Dossier envoyé pour vérification.",
+    "imageUploaded": "Image ajoutée.",
+    "documentUploaded": "Document ajouté.",
+    "documentDeleted": "Document supprimé.",
+    "productSaved": "Annonce enregistrée.",
+    "product_draft": "Annonce repassée en brouillon.",
+    "product_pending_review": "Annonce envoyée en vérification.",
+    "product_published": "Annonce publiée.",
+    "product_rejected": "Annonce refusée.",
+    "product_unpublished": "Annonce dépubliée.",
+    "product_archived": "Annonce archivée.",
+    "request_accept": "Demande acceptée : la réservation est confirmée.",
+    "request_reject": "Demande refusée.",
+    "request_request_info": "Demande d’informations envoyée au client.",
+    "quoteSent": "Devis envoyé.",
+    "quoteWithdrawn": "Devis retiré.",
+    "reservation_handover": "Remise du matériel enregistrée.",
+    "reservation_return": "Retour du matériel enregistré.",
+    "reservation_cancel": "Réservation annulée.",
+    "blockCreated": "Indisponibilité ajoutée.",
+    "blockCancelled": "Indisponibilité supprimée.",
+    "reviewResponded": "Réponse publiée.",
+    "business_draft": "Entreprise repassée en brouillon.",
+    "business_submitted": "Entreprise marquée comme soumise.",
+    "business_under_review": "Entreprise en cours de vérification.",
+    "business_approved": "Entreprise approuvée.",
+    "business_rejected": "Entreprise refusée.",
+    "business_suspended": "Entreprise suspendue.",
+    "businessVerified": "Badge « vérifiée » attribué.",
+    "businessUnverified": "Badge « vérifiée » retiré.",
+    "userSuspended": "Utilisateur suspendu.",
+    "userReactivated": "Utilisateur réactivé.",
+    "reportUpdated": "Signalement mis à jour.",
+    "reviewUpdated": "Avis mis à jour."
+  },
+  "validation": {
+    "required": "Ce champ est obligatoire.",
+    "invalid": "Valeur invalide.",
+    "email": "Adresse e-mail invalide.",
+    "url": "Adresse web invalide (elle doit commencer par https://).",
+    "phone": "Numéro de téléphone invalide. Exemple : 06 12 34 56 78.",
+    "min": "Valeur trop courte ou trop petite.",
+    "max": "Valeur trop longue ou trop grande.",
+    "too_long": "Texte trop long.",
+    "too_short": "Durée trop courte.",
+    "number": "Saisissez un nombre valide.",
+    "amount": "Montant invalide. Exemple : 250 ou 250,50.",
+    "date": "Date invalide.",
+    "time": "Heure invalide (format HH:MM).",
+    "code": "Code invalide.",
+    "totp": "Le code doit contenir 6 chiffres.",
+    "slug": "Uniquement des lettres minuscules, chiffres et tirets.",
+    "attribute_key": "Uniquement des lettres minuscules, chiffres et tirets bas.",
+    "options_format": "Format attendu par ligne : valeur|libellé FR|libellé AR|libellé EN.",
+    "has_children": "Une catégorie qui a des sous-catégories ne peut pas devenir sous-catégorie.",
+    "password_short": "Le mot de passe doit contenir au moins 10 caractères.",
+    "password_mismatch": "Les mots de passe ne correspondent pas.",
+    "accept_terms": "Vous devez accepter les conditions pour continuer.",
+    "description_min": "La description est trop courte.",
+    "unavailable_gt_total": "La quantité indisponible ne peut pas dépasser la quantité totale.",
+    "price_required": "Indiquez au moins un prix (heure, jour ou semaine).",
+    "fulfillment_required": "Choisissez au moins un mode : retrait ou livraison.",
+    "image_required": "Ajoutez au moins une photo avant de publier.",
+    "confirm_delete": "Saisissez le mot demandé pour confirmer.",
+    "spam": "Ce message ressemble à du spam et n’a pas été envoyé.",
+    "invalid_dates": "Dates invalides.",
+    "end_before_start": "La fin doit être postérieure au début.",
+    "start_in_past": "La date de début est déjà passée.",
+    "too_far_ahead": "Date trop éloignée (2 ans maximum).",
+    "below_minimum": "Durée inférieure au minimum de location.",
+    "contact_required": "Indiquez au moins un téléphone public ou un numéro WhatsApp.",
+    "quote_required": "Cette demande n’a pas de prix estimé : envoyez un devis."
+  },
+  "status": {
+    "request": {
+      "pending": "En attente",
+      "info_requested": "Informations demandées",
+      "quoted": "Devis envoyé",
+      "confirmed": "Confirmée",
+      "rejected": "Refusée",
+      "cancelled": "Annulée",
+      "expired": "Expirée"
+    },
+    "quote": {
+      "sent": "En attente de réponse",
+      "accepted": "Accepté",
+      "declined": "Refusé",
+      "expired": "Expiré",
+      "withdrawn": "Retiré"
+    },
+    "reservation": {
+      "confirmed": "Confirmée",
+      "in_progress": "En cours",
+      "completed": "Terminée",
+      "cancelled": "Annulée"
+    },
+    "product": {
+      "draft": "Brouillon",
+      "pending_review": "En vérification",
+      "published": "Publiée",
+      "rejected": "Refusée",
+      "unpublished": "Dépubliée",
+      "archived": "Archivée"
+    },
+    "business": {
+      "draft": "Brouillon",
+      "submitted": "Soumise",
+      "under_review": "En vérification",
+      "approved": "Approuvée",
+      "rejected": "Refusée",
+      "suspended": "Suspendue"
+    },
+    "report": {
+      "open": "Ouvert",
+      "in_review": "En cours d’examen",
+      "resolved": "Résolu",
+      "dismissed": "Classé sans suite"
+    },
+    "review": {
+      "published": "Publié",
+      "hidden": "Masqué"
+    },
+    "subscription": {
+      "complimentary": "Offert",
+      "trialing": "Essai",
+      "active": "Actif",
+      "past_due": "Paiement en retard",
+      "cancelled": "Résilié",
+      "expired": "Expiré"
+    }
+  },
+  "pricing": {
+    "onQuote": "Sur devis",
+    "from": "À partir de",
+    "unit": {
+      "hour": "heure",
+      "day": "jour",
+      "week": "semaine"
+    }
+  },
+  "reviews": {
+    "count": "{count, plural, =0 {Aucun avis} one {# avis} other {# avis}}",
+    "outOfFive": "{value} sur 5",
+    "noReviewsYet": "Pas encore d’avis",
+    "empty": "Aucun avis pour le moment. Seuls les clients ayant terminé une location peuvent laisser un avis.",
+    "verifiedRental": "Location vérifiée",
+    "formerCustomer": "Ancien client",
+    "responseFrom": "Réponse de {name}",
+    "yourRating": "Votre note",
+    "ratingRequired": "Choisissez une note de 1 à 5.",
+    "yourReview": "Votre avis",
+    "optional": "facultatif",
+    "reviewHint": "Décrivez l’état du matériel, la ponctualité et la communication. Restez factuel et courtois.",
+    "publish": "Publier l’avis"
+  },
+  "favorites": {
+    "title": "Mes favoris",
+    "subtitle": "Le matériel que vous avez enregistré.",
+    "add": "Ajouter aux favoris",
+    "remove": "Retirer des favoris",
+    "emptyTitle": "Aucun favori pour l’instant",
+    "emptyBody": "Touchez le cœur sur une annonce pour la retrouver ici.",
+    "explore": "Explorer le matériel",
+    "unavailable": "Cette annonce n’est plus disponible."
+  },
+  "product": {
+    "home": "Accueil",
+    "breadcrumb": "Fil d’Ariane",
+    "photos": "Photos",
+    "showPhoto": "Afficher la photo {n} sur {total}",
+    "noImage": "Pas de photo",
+    "close": "Fermer",
+    "conditionLabel": "État",
+    "condition": {
+      "new": "Neuf",
+      "like_new": "Comme neuf",
+      "good": "Bon état",
+      "fair": "État correct"
+    },
+    "description": "Description",
+    "specifications": "Caractéristiques",
+    "rentalInfo": "Informations de location",
+    "fulfillment": "Retrait / livraison",
+    "pickup": "Retrait chez le loueur",
+    "delivery": "Livraison possible",
+    "deposit": "Caution",
+    "noDeposit": "Aucune caution indiquée",
+    "minDuration": "Durée minimale : {hours, plural, one {# heure} other {# heures}}",
+    "conditions": "Conditions de location",
+    "terms": "Conditions",
+    "yes": "Oui",
+    "no": "Non",
+    "reviews": "Avis",
+    "reportListing": "Signaler l’annonce",
+    "rentPanel": "Réserver ou demander un devis",
+    "per": {
+      "hour": "Par heure",
+      "day": "Par jour",
+      "week": "Par semaine"
+    },
+    "ownListing": "C’est votre annonce : vous ne pouvez pas la réserver.",
+    "signInToRequest": "Connectez-vous pour envoyer une demande de réservation ou de devis.",
+    "signInCta": "Se connecter",
+    "createAccountCta": "Créer un compte gratuit",
+    "approvedBusiness": "Entreprise approuvée",
+    "call": "Appeler",
+    "messageBusiness": "Envoyer un message",
+    "messageTitle": "Écrire à {name}",
+    "messageHint": "Ne partagez jamais de mot de passe ou de coordonnées bancaires par message.",
+    "yourMessage": "Votre message",
+    "send": "Envoyer",
+    "whatsappPrefill": "Bonjour, je suis intéressé(e) par « {title} » vu sur Just Rent It.",
+    "intermediaryNote": "Just Rent It ne perçoit aucun paiement : le prix final, la caution et le contrat sont convenus directement avec l’entreprise.",
+    "related": "Matériel similaire"
+  },
+  "request": {
+    "typeLabel": "Type de demande",
+    "type": {
+      "reservation": "Réservation",
+      "quote": "Devis"
+    },
+    "start": "Début",
+    "end": "Fin",
+    "timezoneNote": "Heures du Maroc (Africa/Casablanca).",
+    "quantity": "Quantité",
+    "fulfillment": "Retrait ou livraison",
+    "fulfillmentOptions": {
+      "either": "Indifférent",
+      "pickup": "Retrait",
+      "delivery": "Livraison"
+    },
+    "checking": "Vérification de la disponibilité…",
+    "available": "Disponible sur cette période",
+    "unavailable": "Indisponible sur cette période pour cette quantité.",
+    "onlyRemaining": "{count, plural, one {Plus que # unité disponible} other {Plus que # unités disponibles}}",
+    "estimate": "Estimation",
+    "estimateNote": "estimation indicative, hors caution et frais éventuels",
+    "message": "Message à l’entreprise",
+    "messageHint": "Précisez l’usage, le lieu de livraison ou vos questions.",
+    "optional": "facultatif",
+    "submitReservation": "Envoyer la demande de réservation",
+    "submitQuote": "Demander un devis",
+    "noPaymentNote": "Aucun paiement en ligne : l’entreprise confirme votre demande, puis vous réglez directement avec elle.",
+    "dateErrors": {
+      "invalid_dates": "Choisissez des dates valides.",
+      "end_before_start": "La fin doit être postérieure au début.",
+      "start_in_past": "La date de début est déjà passée.",
+      "too_long": "La durée maximale est d’un an.",
+      "too_far_ahead": "Les réservations sont possibles jusqu’à 2 ans à l’avance.",
+      "below_minimum": "Durée inférieure au minimum de location de cette annonce.",
+      "invalid": "Demande invalide.",
+      "not_found": "Cette annonce n’est plus disponible.",
+      "rate_limited": "Trop de vérifications. Patientez un instant.",
+      "network": "Impossible de vérifier la disponibilité. Vérifiez votre connexion."
+    }
+  },
+  "report": {
+    "open": "Signaler",
+    "title": "Signaler un contenu",
+    "description": "Votre signalement est confidentiel. Notre équipe l’examine et prend les mesures nécessaires.",
+    "reason": "Motif",
+    "chooseReason": "Choisissez un motif",
+    "reasons": {
+      "fraud": "Fraude ou arnaque",
+      "inappropriate": "Contenu inapproprié",
+      "spam": "Spam",
+      "misleading": "Informations trompeuses",
+      "harassment": "Harcèlement",
+      "safety": "Danger ou sécurité",
+      "other": "Autre"
+    },
+    "details": "Détails",
+    "optional": "facultatif",
+    "submit": "Envoyer le signalement",
+    "thanks": "Merci. Votre signalement a été transmis à l’équipe de modération.",
+    "close": "Fermer"
+  },
+  "categories": {
+    "title": "Toutes les catégories",
+    "subtitle": "Parcourez le matériel disponible à la location par catégorie.",
+    "metaDescription": "Toutes les catégories de matériel à louer au Maroc : BTP, outillage, événementiel, audiovisuel, jardin et plus.",
+    "breadcrumb": "Fil d’Ariane",
+    "subcategories": "Sous-catégories",
+    "rentCategory": "Location {category}",
+    "categoryMeta": "Location {category} au Maroc auprès d’entreprises de location approuvées. Comparez les prix et envoyez une demande en ligne.",
+    "inCity": "Location {category} à {city}",
+    "cityMeta": "Location {category} à {city} : comparez les offres des loueurs approuvés et envoyez une demande de réservation ou de devis."
+  },
+  "business": {
+    "metaDescription": "{name} : matériel à louer, horaires, zone desservie et avis clients sur Just Rent It.",
+    "verified": "Entreprise vérifiée",
+    "verifiedHint": "Les documents de cette entreprise ont été contrôlés par l’équipe Just Rent It.",
+    "catalog": "{count, plural, =0 {Catalogue} one {Catalogue (# annonce)} other {Catalogue (# annonces)}}",
+    "noProducts": "Aucune annonce publiée pour le moment.",
+    "categories": "Catégories",
+    "serviceArea": "Zone desservie",
+    "openingHours": "Horaires d’ouverture",
+    "closed": "Fermé",
+    "days": {
+      "mon": "Lundi",
+      "tue": "Mardi",
+      "wed": "Mercredi",
+      "thu": "Jeudi",
+      "fri": "Vendredi",
+      "sat": "Samedi",
+      "sun": "Dimanche"
+    },
+    "conditions": "Conditions de location",
+    "contact": "Contact",
+    "reviews": "Avis clients",
+    "report": "Signaler l’entreprise"
+  },
+  "home": {
+    "heroTitle": "Louez le bon matériel, près de chez vous",
+    "heroSubtitle": "Outillage, BTP, événementiel, audiovisuel : comparez les offres d’entreprises de location approuvées partout au Maroc.",
+    "searchLabel": "Recherche",
+    "searchPlaceholder": "Que voulez-vous louer ?",
+    "categoryLabel": "Catégorie",
+    "anyCategory": "Toutes catégories",
+    "cityLabel": "Ville",
+    "anyCity": "Toutes villes",
+    "searchButton": "Rechercher",
+    "trustLine": "Seules les entreprises approuvées par notre équipe peuvent publier.",
+    "categoriesTitle": "Parcourir par catégorie",
+    "allCategories": "Toutes les catégories",
+    "listingCount": "{count, plural, =0 {Aucune annonce} one {# annonce} other {# annonces}}",
+    "latestTitle": "Nouveautés",
+    "seeAll": "Tout voir",
+    "howTitle": "Comment ça marche",
+    "step1Title": "Trouvez",
+    "step1Body": "Recherchez par catégorie, ville et dates, et comparez les offres.",
+    "step2Title": "Demandez",
+    "step2Body": "Envoyez une demande de réservation ou de devis et échangez avec l’entreprise.",
+    "step3Title": "Louez",
+    "step3Body": "L’entreprise confirme. Vous récupérez le matériel et réglez directement avec elle.",
+    "businessesTitle": "Entreprises de location",
+    "proTitle": "Vous louez du matériel ?",
+    "proBody": "Créez votre vitrine, recevez des demandes qualifiées et gérez vos disponibilités au même endroit. Gratuit pendant le lancement.",
+    "proCta": "Créer mon espace pro"
+  },
+  "how": {
+    "title": "Comment fonctionne Just Rent It",
+    "intro": "Just Rent It met en relation les clients et les entreprises de location de matériel au Maroc. Nous ne sommes pas partie au contrat de location : nous facilitons la recherche, la demande et l’échange.",
+    "customersTitle": "Pour les clients",
+    "steps": {
+      "search": {
+        "title": "Recherchez",
+        "body": "Filtrez par catégorie, ville, dates, prix et caractéristiques. Les prix sont indiqués en dirhams (MAD)."
+      },
+      "request": {
+        "title": "Envoyez une demande",
+        "body": "Demandez une réservation sur des dates précises, ou un devis pour un besoin sur mesure. Aucun paiement n’est demandé en ligne."
+      },
+      "confirm": {
+        "title": "L’entreprise répond",
+        "body": "Elle confirme, refuse, demande des précisions ou envoie un devis. Vous êtes notifié et pouvez échanger par messagerie."
+      },
+      "rent": {
+        "title": "Récupérez le matériel",
+        "body": "Retrait ou livraison selon l’offre. La caution, le contrat et le paiement sont réglés directement avec l’entreprise."
+      },
+      "review": {
+        "title": "Donnez votre avis",
+        "body": "Après la location, laissez un avis vérifié pour aider les autres clients."
+      }
+    },
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "payment": {
+        "q": "Est-ce que je paie sur Just Rent It ?",
+        "a": "Non. La plateforme ne gère aucun paiement. Vous réglez directement l’entreprise selon les modalités qu’elle vous indique."
+      },
+      "deposit": {
+        "q": "Une caution est-elle demandée ?",
+        "a": "Cela dépend de l’entreprise et du matériel. Le montant indicatif est affiché sur l’annonce lorsqu’il est renseigné ; il est confirmé par l’entreprise."
+      },
+      "cancel": {
+        "q": "Puis-je annuler ma demande ?",
+        "a": "Oui, depuis « Mes demandes » tant qu’elle n’est pas confirmée, et depuis « Mes réservations » ensuite. Prévenez l’entreprise le plus tôt possible."
+      },
+      "verified": {
+        "q": "Que signifie « entreprise vérifiée » ?",
+        "a": "Toutes les entreprises sont approuvées avant de publier. Le badge « vérifiée » indique en plus que leurs documents professionnels ont été contrôlés."
+      },
+      "quote": {
+        "q": "Quelle différence entre réservation et devis ?",
+        "a": "La réservation porte sur un prix affiché et des dates précises. Le devis permet à l’entreprise de proposer un prix adapté (quantité, livraison, durée longue…)."
+      },
+      "privacy": {
+        "q": "Mes coordonnées sont-elles partagées ?",
+        "a": "Votre téléphone n’est visible par l’entreprise qu’une fois la réservation confirmée. Les messages sont privés entre vous et l’entreprise."
+      }
+    },
+    "ctaExplore": "Explorer le matériel",
+    "ctaPro": "Je suis loueur"
+  },
+  "forBusinesses": {
+    "title": "Développez votre activité de location",
+    "subtitle": "Une vitrine en ligne, des demandes qualifiées et un outil simple pour gérer stocks, réservations et devis.",
+    "createBusiness": "Créer mon entreprise",
+    "goToDashboard": "Accéder à mon espace",
+    "cta": "Commencer gratuitement",
+    "freeNote": "Gratuit pendant la phase de lancement. Aucun paiement en ligne n’est requis.",
+    "featuresTitle": "Tout ce qu’il faut pour louer en ligne",
+    "features": {
+      "storefront": {
+        "title": "Vitrine professionnelle",
+        "body": "Profil, horaires, zone desservie, catalogue et avis vérifiés, optimisés pour Google."
+      },
+      "requests": {
+        "title": "Demandes et devis",
+        "body": "Acceptez, refusez, demandez des précisions ou envoyez un devis détaillé en quelques clics."
+      },
+      "calendar": {
+        "title": "Stock et calendrier",
+        "body": "Le système empêche la surréservation et prend en compte vos indisponibilités et locations hors plateforme."
+      },
+      "messages": {
+        "title": "Messagerie intégrée",
+        "body": "Échangez avec vos clients sans partager vos coordonnées personnelles."
+      },
+      "analytics": {
+        "title": "Statistiques",
+        "body": "Vues, contacts, demandes et taux de réponse, sans suivi publicitaire."
+      },
+      "verified": {
+        "title": "Badge vérifiée",
+        "body": "Transmettez vos documents professionnels pour rassurer vos clients."
+      }
+    },
+    "stepsTitle": "Comment démarrer",
+    "stepN": "Étape {n}",
+    "steps": {
+      "account": {
+        "title": "Créez votre compte",
+        "body": "Choisissez « Professionnel » et confirmez votre e-mail."
+      },
+      "profile": {
+        "title": "Complétez le profil",
+        "body": "Informations de l’entreprise, ville, catégories et documents."
+      },
+      "review": {
+        "title": "Vérification",
+        "body": "Notre équipe examine votre dossier, généralement sous 2 jours ouvrés."
+      },
+      "publish": {
+        "title": "Publiez",
+        "body": "Ajoutez votre matériel et recevez vos premières demandes."
+      }
+    }
+  },
+  "legal": {
+    "navLabel": "Documents légaux",
+    "draftNotice": "Projet de document en cours de validation juridique. Ce texte n’a pas encore été relu par un avocat et peut évoluer avant le lancement officiel.",
+    "lastUpdated": "Dernière mise à jour : décembre 2026 (projet)",
+    "terms": {
+      "title": "Conditions générales d’utilisation",
+      "sections": [
+        {
+          "h": "1. Objet",
+          "p": [
+            "Les présentes conditions régissent l’utilisation de la plateforme Just Rent It, qui permet à des clients de trouver du matériel proposé à la location par des entreprises professionnelles établies au Maroc et de leur adresser des demandes de réservation ou de devis."
+          ]
+        },
+        {
+          "h": "2. Rôle de la plateforme",
+          "p": [
+            "Just Rent It agit uniquement en tant qu’intermédiaire technique. La plateforme n’est ni loueur, ni propriétaire du matériel, ni partie au contrat de location conclu entre le client et l’entreprise.",
+            "Aucun paiement, aucune caution et aucun contrat de location ne sont gérés par la plateforme dans sa version actuelle."
+          ]
+        },
+        {
+          "h": "3. Compte utilisateur",
+          "p": [
+            "La création d’un compte nécessite une adresse e-mail valide et confirmée. Vous êtes responsable de la confidentialité de vos identifiants et de toute activité réalisée depuis votre compte.",
+            "Vous vous engagez à fournir des informations exactes et à les tenir à jour."
+          ]
+        },
+        {
+          "h": "4. Demandes, devis et réservations",
+          "p": [
+            "Une demande de réservation n’engage l’entreprise qu’après sa confirmation. Un devis accepté avant sa date d’expiration vaut confirmation de la réservation aux conditions indiquées.",
+            "Les prix affichés sont indicatifs et exprimés en dirhams (MAD). Les conditions définitives (prix, caution, assurance, état des lieux) sont convenues directement avec l’entreprise."
+          ]
+        },
+        {
+          "h": "5. Avis",
+          "p": [
+            "Seuls les clients ayant terminé une location via la plateforme peuvent publier un avis. Les avis doivent être sincères, factuels et respectueux. Just Rent It peut masquer un avis contraire aux règles d’utilisation."
+          ]
+        },
+        {
+          "h": "6. Comportements interdits",
+          "p": [
+            "Il est interdit d’utiliser la plateforme à des fins frauduleuses, de publier des contenus illicites ou trompeurs, de harceler d’autres utilisateurs ou de contourner les mesures de sécurité. Voir les règles d’utilisation."
+          ]
+        },
+        {
+          "h": "7. Responsabilité",
+          "p": [
+            "Just Rent It ne garantit pas la disponibilité, la conformité ou l’état du matériel, qui relèvent de la responsabilité de l’entreprise. La responsabilité de la plateforme est limitée au fonctionnement du service d’intermédiation, dans les limites permises par la loi marocaine, notamment la loi n° 31-08 relative à la protection du consommateur."
+          ]
+        },
+        {
+          "h": "8. Suspension et suppression",
+          "p": [
+            "Vous pouvez supprimer votre compte à tout moment depuis votre espace. Just Rent It peut suspendre un compte en cas de manquement aux présentes conditions."
+          ]
+        },
+        {
+          "h": "9. Droit applicable",
+          "p": [
+            "Les présentes conditions sont soumises au droit marocain. À défaut de résolution amiable, les tribunaux compétents du Royaume du Maroc seront saisis."
+          ]
+        }
+      ]
+    },
+    "professionalTerms": {
+      "title": "Conditions professionnelles",
+      "sections": [
+        {
+          "h": "1. Accès professionnel",
+          "p": [
+            "L’espace professionnel est réservé aux entreprises de location légalement établies au Maroc. Seules les entreprises approuvées par l’équipe Just Rent It peuvent publier des annonces."
+          ]
+        },
+        {
+          "h": "2. Vérification",
+          "p": [
+            "L’entreprise s’engage à fournir des informations exactes et des documents authentiques (registre de commerce, identifiant fiscal, etc.). Les documents sont conservés de façon confidentielle et consultés uniquement par l’équipe de vérification."
+          ]
+        },
+        {
+          "h": "3. Annonces",
+          "p": [
+            "L’entreprise est seule responsable du contenu de ses annonces, de l’exactitude des prix, des quantités disponibles et de l’état du matériel. Les annonces doivent correspondre à du matériel réellement disponible à la location."
+          ]
+        },
+        {
+          "h": "4. Traitement des demandes",
+          "p": [
+            "L’entreprise s’engage à répondre aux demandes dans un délai raisonnable et à honorer les réservations confirmées. Les annulations doivent rester exceptionnelles et être justifiées auprès du client."
+          ]
+        },
+        {
+          "h": "5. Données des clients",
+          "p": [
+            "Les coordonnées des clients ne peuvent être utilisées que pour l’exécution de la location concernée, dans le respect de la loi n° 09-08. Toute prospection commerciale non sollicitée est interdite."
+          ]
+        },
+        {
+          "h": "6. Abonnement",
+          "p": [
+            "Pendant la phase de lancement, l’accès est gratuit. Toute évolution tarifaire sera notifiée à l’avance et ne s’appliquera qu’après acceptation."
+          ]
+        },
+        {
+          "h": "7. Suspension",
+          "p": [
+            "Just Rent It peut suspendre une entreprise en cas de fraude, de plaintes répétées ou de non-respect des présentes conditions."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "sections": [
+        {
+          "h": "1. Responsable du traitement",
+          "p": [
+            "Les données personnelles sont traitées par l’éditeur de Just Rent It, conformément à la loi n° 09-08 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel. Les formalités auprès de la CNDP doivent être accomplies avant le lancement."
+          ]
+        },
+        {
+          "h": "2. Données collectées",
+          "p": [
+            "Compte : nom, adresse e-mail, téléphone (facultatif), langue préférée.",
+            "Activité : favoris, demandes, devis, réservations, messages, avis et signalements.",
+            "Professionnels : informations de l’entreprise et documents de vérification.",
+            "Technique : journaux de sécurité et statistiques agrégées sans cookie publicitaire."
+          ]
+        },
+        {
+          "h": "3. Finalités",
+          "p": [
+            "Fournir le service de mise en relation, sécuriser les comptes, prévenir la fraude, modérer les contenus et envoyer les notifications liées à votre activité."
+          ]
+        },
+        {
+          "h": "4. Destinataires",
+          "p": [
+            "Vos coordonnées ne sont communiquées à une entreprise que dans le cadre d’une demande que vous lui adressez. Les messages sont privés entre les participants ; l’équipe de modération ne peut les consulter qu’en cas de signalement, et cet accès est journalisé."
+          ]
+        },
+        {
+          "h": "5. Durées de conservation",
+          "p": [
+            "Les données de compte sont conservées tant que le compte est actif. À la suppression du compte, les données d’identification sont anonymisées ; les historiques de réservation nécessaires aux entreprises sont conservés sans identification directe."
+          ]
+        },
+        {
+          "h": "6. Vos droits",
+          "p": [
+            "Vous disposez d’un droit d’accès, de rectification, d’opposition et de suppression. Vous pouvez modifier vos données et supprimer votre compte depuis votre espace, ou contacter l’éditeur. Vous pouvez également saisir la CNDP."
+          ]
+        },
+        {
+          "h": "7. Sécurité",
+          "p": [
+            "Les mots de passe sont chiffrés, les sessions protégées, et l’authentification en deux étapes est disponible pour tous et obligatoire pour les administrateurs."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookies",
+      "sections": [
+        {
+          "h": "Cookies utilisés",
+          "p": [
+            "Just Rent It utilise uniquement des cookies strictement nécessaires : cookie de session (connexion), cookie de vérification en deux étapes et préférence de langue.",
+            "Aucun cookie publicitaire ou de pistage tiers n’est déposé. Les statistiques de fréquentation sont calculées sans cookie, à partir d’identifiants techniques anonymisés quotidiennement."
+          ]
+        },
+        {
+          "h": "Gestion",
+          "p": [
+            "Ces cookies étant indispensables au fonctionnement du service, ils ne nécessitent pas de consentement. Vous pouvez les supprimer depuis votre navigateur ; vous serez alors déconnecté."
+          ]
+        }
+      ]
+    },
+    "acceptableUse": {
+      "title": "Règles d’utilisation",
+      "sections": [
+        {
+          "h": "Contenus interdits",
+          "p": [
+            "Matériel illégal, dangereux ou volé ; annonces trompeuses ou fictives ; contenus offensants, discriminatoires ou à caractère sexuel ; données personnelles de tiers."
+          ]
+        },
+        {
+          "h": "Comportements interdits",
+          "p": [
+            "Arnaques, demandes de paiement hors du cadre convenu, usurpation d’identité, harcèlement, spam, collecte automatisée de données, tentative de contournement de la sécurité."
+          ]
+        },
+        {
+          "h": "Messagerie",
+          "p": [
+            "La messagerie sert uniquement à préparer la location. Ne communiquez jamais vos mots de passe ou coordonnées bancaires."
+          ]
+        },
+        {
+          "h": "Sanctions",
+          "p": [
+            "Les contenus contraires aux règles peuvent être masqués, et les comptes concernés suspendus, après examen par l’équipe de modération."
+          ]
+        }
+      ]
+    },
+    "reporting": {
+      "title": "Signaler un contenu",
+      "sections": [
+        {
+          "h": "Comment signaler",
+          "p": [
+            "Utilisez le bouton « Signaler » présent sur chaque annonce, page d’entreprise, avis et conversation. Vous devez être connecté afin d’éviter les abus."
+          ]
+        },
+        {
+          "h": "Traitement",
+          "p": [
+            "Chaque signalement est examiné par l’équipe de modération. Selon la gravité, le contenu peut être masqué, l’annonce dépubliée ou le compte suspendu. Vous êtes notifié lorsque le signalement est traité."
+          ]
+        },
+        {
+          "h": "Urgence",
+          "p": [
+            "En cas de danger immédiat ou d’infraction pénale, contactez directement les autorités compétentes."
+          ]
+        }
+      ]
+    }
+  },
+  "errorsPage": {
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "Cette page n’existe pas ou n’est plus disponible.",
+    "errorTitle": "Une erreur est survenue",
+    "errorBody": "Le problème a été enregistré. Réessayez dans un instant.",
+    "retry": "Réessayer",
+    "home": "Retour à l’accueil",
+    "explore": "Explorer le matériel"
+  },
+  "account": {
+    "nav": {
+      "label": "Mon compte",
+      "overview": "Profil",
+      "favorites": "Favoris",
+      "requests": "Demandes",
+      "reservations": "Réservations",
+      "messages": "Messages",
+      "notifications": "Notifications",
+      "security": "Sécurité"
+    },
+    "overview": {
+      "title": "Bonjour {name}",
+      "subtitle": "Gérez votre profil, vos demandes et vos préférences.",
+      "welcome": "Bienvenue sur Just Rent It ! Votre compte est prêt.",
+      "proPendingTitle": "Terminez la création de votre entreprise",
+      "proPendingBody": "Votre compte professionnel est créé. Complétez le profil de votre entreprise pour la soumettre à vérification.",
+      "proPendingCta": "Continuer",
+      "reviewTitle": "Une location terminée attend votre avis",
+      "proDashboard": "Espace professionnel",
+      "deleteLink": "Supprimer mon compte"
+    },
+    "profile": {
+      "title": "Informations personnelles",
+      "subtitle": "Ces informations sont partagées avec une entreprise uniquement lorsque vous lui envoyez une demande.",
+      "name": "Nom complet",
+      "email": "Adresse e-mail",
+      "emailHint": "Pour changer d’adresse, contactez le support.",
+      "phone": "Téléphone",
+      "phoneHint": "Visible par l’entreprise une fois votre réservation confirmée.",
+      "optional": "facultatif",
+      "language": "Langue préférée",
+      "save": "Enregistrer"
+    },
+    "preferences": {
+      "title": "Notifications par e-mail",
+      "subtitle": "Choisissez les e-mails que vous souhaitez recevoir.",
+      "requests": "Demandes et devis",
+      "messages": "Nouveaux messages",
+      "reservations": "Réservations et rappels",
+      "reviews": "Invitations à laisser un avis",
+      "securityNote": "Les e-mails de sécurité (confirmation, mot de passe) sont toujours envoyés.",
+      "save": "Enregistrer"
+    },
+    "security": {
+      "title": "Sécurité",
+      "subtitle": "Mot de passe, vérification en deux étapes et sessions actives.",
+      "adminRequiredTitle": "Vérification en deux étapes obligatoire",
+      "adminRequiredBody": "Les administrateurs doivent activer la vérification en deux étapes pour accéder à l’administration.",
+      "passwordTitle": "Mot de passe",
+      "passwordSubtitle": "Changer votre mot de passe déconnecte vos autres sessions.",
+      "needPassword": "Votre compte utilise la connexion Google. Définissez un mot de passe pour activer la vérification en deux étapes.",
+      "setPassword": "Définir un mot de passe",
+      "twoFactorTitle": "Vérification en deux étapes",
+      "twoFactorSubtitle": "Protégez votre compte avec un code généré par une application d’authentification.",
+      "enabled": "Activée",
+      "disabled": "Désactivée",
+      "sessionsTitle": "Sessions",
+      "sessionsSubtitle": "Déconnectez les appareils que vous n’utilisez plus.",
+      "revokeOthers": "Déconnecter les autres sessions"
+    },
+    "delete": {
+      "title": "Supprimer mon compte",
+      "subtitle": "Cette action est définitive.",
+      "whatHappensTitle": "Ce qui va se passer",
+      "point1": "Vos informations personnelles (nom, e-mail, téléphone) seront anonymisées.",
+      "point2": "Vos demandes en cours seront annulées et vos favoris supprimés.",
+      "point3": "Vos avis resteront visibles sous la mention « Ancien client ».",
+      "point4": "Impossible si vous avez une réservation en cours ou à venir, ou si vous êtes propriétaire d’une entreprise active.",
+      "password": "Mot de passe",
+      "recentSignIn": "Pour confirmer, reconnectez-vous récemment (moins de 10 minutes) avec Google.",
+      "confirmLabel": "Saisissez {word} pour confirmer",
+      "confirmWord": "SUPPRIMER",
+      "submit": "Supprimer définitivement"
+    }
+  },
+  "requests": {
+    "customerTitle": "Mes demandes",
+    "customerSubtitle": "Vos demandes de réservation et de devis.",
+    "emptyCustomerTitle": "Aucune demande",
+    "emptyCustomerBody": "Trouvez du matériel et envoyez votre première demande.",
+    "explore": "Explorer le matériel",
+    "backToList": "Toutes mes demandes",
+    "createdTitle": "Demande envoyée",
+    "createdBody": "L’entreprise a été notifiée. Vous recevrez une notification dès sa réponse.",
+    "reservationCreated": "Votre réservation est confirmée",
+    "viewReservation": "Voir la réservation",
+    "infoRequestedTitle": "L’entreprise a besoin de précisions",
+    "infoRequestedBody": "Répondez dans la conversation pour que l’entreprise puisse traiter votre demande.",
+    "typeLabel": "Type",
+    "type": {
+      "reservation": "Réservation",
+      "quote": "Devis"
+    },
+    "period": "Période",
+    "quantity": "Quantité",
+    "quantityN": "{count, plural, one {# unité} other {# unités}}",
+    "fulfillment": "Retrait / livraison",
+    "fulfillmentOptions": {
+      "either": "Indifférent",
+      "pickup": "Retrait",
+      "delivery": "Livraison"
+    },
+    "estimate": "Estimation",
+    "estimateNote": "indicatif",
+    "expiresAt": "Expire le",
+    "sentOn": "Envoyée le",
+    "yourMessage": "Votre message",
+    "businessNote": "Réponse de l’entreprise",
+    "quotes": "Devis",
+    "acceptQuote": "Accepter le devis",
+    "acceptConfirm": "Accepter ce devis ? La réservation sera confirmée aux conditions indiquées.",
+    "declineQuote": "Refuser le devis",
+    "declineConfirm": "Refuser ce devis ?",
+    "cancelRequest": "Annuler la demande",
+    "cancelConfirm": "Annuler cette demande ?",
+    "openConversation": "Ouvrir la conversation",
+    "viewListing": "Voir l’annonce"
+  },
+  "reservations": {
+    "customerTitle": "Mes réservations",
+    "customerSubtitle": "Vos locations confirmées, en cours et passées.",
+    "emptyCustomerTitle": "Aucune réservation",
+    "emptyCustomerBody": "Vos réservations confirmées apparaîtront ici.",
+    "explore": "Explorer le matériel",
+    "backToList": "Toutes mes réservations",
+    "reservationN": "Réservation {reference}",
+    "confirmedTitle": "Réservation confirmée",
+    "confirmedBody": "Contactez l’entreprise pour organiser le retrait ou la livraison. Le paiement et la caution se règlent directement avec elle.",
+    "period": "Période",
+    "fulfillment": "Retrait / livraison",
+    "fulfillmentOptions": {
+      "either": "À convenir",
+      "pickup": "Retrait",
+      "delivery": "Livraison"
+    },
+    "agreedTotal": "Total convenu",
+    "paymentNote": "Just Rent It ne gère aucun paiement. Réglez directement l’entreprise selon ses conditions.",
+    "handedOverAt": "Matériel remis le",
+    "returnedAt": "Matériel rendu le",
+    "cancelledAt": "Annulée le",
+    "reason": "Motif",
+    "cancel": "Annuler la réservation",
+    "cancelConfirm": "Annuler cette réservation ? L’entreprise sera prévenue.",
+    "cancelReason": "Motif de l’annulation",
+    "openConversation": "Ouvrir la conversation",
+    "reportBusiness": "Signaler un problème",
+    "toReview": "Avis à donner",
+    "leaveReview": "Laisser un avis",
+    "leaveReviewHint": "Votre avis aide les autres clients. Il sera publié avec la mention « Location vérifiée ».",
+    "yourReview": "Votre avis"
+  },
+  "quotes": {
+    "quote": "Devis",
+    "sentOn": "Envoyé le",
+    "validUntil": "Valable jusqu’au",
+    "lines": "Détail du devis",
+    "item": "Article",
+    "qty": "Qté",
+    "amount": "Montant",
+    "fee": "Frais",
+    "total": "Total",
+    "conditions": "Conditions"
+  },
+  "messages": {
+    "title": "Messages",
+    "subtitle": "Vos conversations avec les entreprises de location.",
+    "proSubtitle": "Vos conversations avec les clients.",
+    "emptyTitle": "Aucune conversation",
+    "emptyBody": "Les conversations démarrent depuis une annonce ou une demande.",
+    "backToList": "Toutes les conversations",
+    "thread": "Fil de la conversation",
+    "noMessages": "Aucun message pour l’instant.",
+    "you": "Vous",
+    "deletedUser": "Utilisateur supprimé",
+    "hiddenByModeration": "Message masqué par la modération.",
+    "unread": "Non lu",
+    "reply": "Votre réponse",
+    "placeholder": "Écrivez votre message…",
+    "privacyHint": "Ne partagez jamais de mot de passe ni de coordonnées bancaires.",
+    "send": "Envoyer",
+    "readOnly": "Cette conversation est en lecture seule.",
+    "report": "Signaler la conversation",
+    "system": {
+      "request_created": "Demande de réservation {reference} envoyée.",
+      "quote_requested": "Demande de devis {reference} envoyée.",
+      "quote_sent": "Devis {reference} envoyé.",
+      "quote_withdrawn": "Devis {reference} retiré.",
+      "quote_accepted": "Devis {reference} accepté : réservation confirmée.",
+      "quote_declined": "Devis {reference} refusé.",
+      "request_cancelled": "Demande {reference} annulée par le client.",
+      "request_confirmed": "Demande {reference} acceptée : réservation confirmée.",
+      "request_rejected": "Demande {reference} refusée.",
+      "request_info_requested": "L’entreprise demande des précisions sur la demande {reference}.",
+      "reservation_in_progress": "Réservation {reference} : matériel remis.",
+      "reservation_completed": "Réservation {reference} : matériel rendu, location terminée.",
+      "reservation_cancelled": "Réservation {reference} annulée."
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Toute l’activité de votre compte.",
+    "markAllRead": "Tout marquer comme lu",
+    "unread": "Non lue",
+    "emptyTitle": "Aucune notification",
+    "emptyBody": "Vous serez notifié des réponses, devis et réservations.",
+    "types": {
+      "business_submitted": "Nouvelle entreprise à vérifier : {businessName}.",
+      "business_approved": "Votre entreprise {businessName} est approuvée. Vous pouvez publier vos annonces.",
+      "business_rejected": "Votre dossier {businessName} a été refusé. Consultez le motif et corrigez-le.",
+      "business_suspended": "Votre entreprise {businessName} est suspendue.",
+      "business_reactivated": "Votre entreprise {businessName} est de nouveau active.",
+      "product_approved": "Votre annonce « {productTitle} » est publiée.",
+      "product_rejected": "Votre annonce « {productTitle} » a été refusée.",
+      "product_unpublished": "Votre annonce « {productTitle} » a été dépubliée par la modération.",
+      "request_new": "Nouvelle demande {reference} pour « {productTitle} ».",
+      "request_info_requested": "{businessName} demande des précisions sur votre demande {reference}.",
+      "request_rejected": "Votre demande {reference} a été refusée.",
+      "request_cancelled": "La demande {reference} a été annulée par le client.",
+      "request_expired": "La demande {reference} a expiré sans réponse.",
+      "request_customer_replied": "Le client a répondu concernant la demande {reference}.",
+      "quote_new": "Nouveau devis {reference} de {businessName}.",
+      "quote_accepted": "Devis {reference} accepté : réservation {reservationReference} confirmée.",
+      "quote_declined": "Le devis {reference} a été refusé.",
+      "quote_expired": "Le devis {reference} a expiré.",
+      "quote_withdrawn": "Le devis {reference} a été retiré par l’entreprise.",
+      "reservation_confirmed": "Réservation {reference} confirmée par {businessName}.",
+      "reservation_cancelled": "La réservation {reference} a été annulée.",
+      "reservation_started": "Réservation {reference} : le matériel a été remis.",
+      "reservation_completed": "Réservation {reference} terminée.",
+      "reservation_reminder": "Rappel : la réservation {reference} commence bientôt.",
+      "message_new": "Nouveau message.",
+      "review_new": "Nouvel avis ({rating}/5) sur la réservation {reference}.",
+      "review_response": "L’entreprise a répondu à votre avis.",
+      "review_eligible": "Comment s’est passée la location {reference} ? Laissez un avis.",
+      "report_resolved": "Votre signalement a été traité. Merci."
+    }
+  },
+  "pro": {
+    "nav": {
+      "label": "Espace professionnel",
+      "overview": "Tableau de bord",
+      "onboarding": "Créer mon entreprise",
+      "profile": "Profil de l’entreprise",
+      "products": "Annonces",
+      "requests": "Demandes",
+      "reservations": "Réservations",
+      "calendar": "Calendrier",
+      "messages": "Messages",
+      "reviews": "Avis",
+      "analytics": "Statistiques",
+      "subscription": "Abonnement"
+    },
+    "statusBanner": {
+      "draft": {
+        "title": "Profil incomplet",
+        "body": "Complétez votre profil et soumettez-le pour vérification afin de publier vos annonces."
+      },
+      "submitted": {
+        "title": "Dossier envoyé",
+        "body": "Notre équipe va examiner votre entreprise. Vous pouvez préparer vos annonces en brouillon."
+      },
+      "under_review": {
+        "title": "Vérification en cours",
+        "body": "Votre dossier est en cours d’examen. Vous serez notifié de la décision."
+      },
+      "approved": {
+        "title": "Entreprise approuvée",
+        "body": "Vous pouvez publier vos annonces."
+      },
+      "rejected": {
+        "title": "Dossier refusé",
+        "body": "Corrigez les points indiqués puis soumettez à nouveau votre dossier."
+      },
+      "suspended": {
+        "title": "Entreprise suspendue",
+        "body": "Vos annonces ne sont plus visibles. Contactez le support pour plus d’informations."
+      },
+      "note": "Motif",
+      "complete": "Compléter mon dossier"
+    },
+    "overview": {
+      "title": "Tableau de bord",
+      "subtitle": "L’essentiel de votre activité.",
+      "openRequests": "Demandes à traiter",
+      "pendingRequests": "Demandes en attente",
+      "upcoming": "Réservations à venir",
+      "active": "Locations en cours",
+      "activeProducts": "Annonces publiées",
+      "drafts": "{count, plural, =0 {Aucun brouillon} one {# brouillon} other {# brouillons}}",
+      "unavailableNow": "Unités indisponibles",
+      "views30": "Vues (30 jours)",
+      "contacts30": "Contacts (30 jours)",
+      "responseRate": "Taux de réponse",
+      "responseRateHint": "Demandes traitées sur les 30 derniers jours",
+      "nextReservations": "Prochaines réservations",
+      "noUpcoming": "Aucune réservation à venir.",
+      "noOpenRequests": "Aucune demande à traiter.",
+      "seeAll": "Tout voir",
+      "addProduct": "Ajouter une annonce"
+    },
+    "onboarding": {
+      "title": "Créer mon entreprise",
+      "subtitle": "Trois étapes pour commencer à recevoir des demandes.",
+      "stepN": "Étape {n}",
+      "steps": {
+        "profile": "Profil de l’entreprise",
+        "documents": "Documents",
+        "submit": "Envoi pour vérification"
+      },
+      "done": "Terminé",
+      "todo": "À faire",
+      "customerAccount": "Vous utilisez un compte client. Transformez-le en compte professionnel pour créer votre entreprise.",
+      "becomePro": "Passer en compte professionnel",
+      "profileTitle": "Profil de l’entreprise",
+      "profileHint": "Ces informations apparaîtront sur votre vitrine publique, sauf la section privée.",
+      "documentsTitle": "Documents de vérification",
+      "documentsHint": "Registre de commerce, identifiant fiscal ou autre justificatif (PDF, JPG ou PNG, 10 Mo max.). Visibles uniquement par l’équipe de vérification.",
+      "submitTitle": "Envoyer pour vérification",
+      "submitHint": "Vérifiez vos informations avant l’envoi. La vérification prend généralement 2 jours ouvrés.",
+      "submit": "Envoyer mon dossier",
+      "inReviewTitle": "Dossier en cours d’examen",
+      "inReviewBody": "Vous serez notifié par e-mail. En attendant, vous pouvez préparer vos annonces.",
+      "approvedTitle": "Votre entreprise est approuvée",
+      "approvedBody": "Ajoutez votre matériel pour recevoir vos premières demandes.",
+      "addFirstProduct": "Ajouter ma première annonce"
+    },
+    "profile": {
+      "title": "Profil de l’entreprise",
+      "subtitle": "Informations publiques et privées de votre entreprise.",
+      "viewPublic": "Voir la page publique",
+      "detailsTitle": "Informations",
+      "imagesTitle": "Logo et couverture",
+      "imagesHint": "JPG, PNG ou WebP, 8 Mo max. Les images sont recadrées et optimisées automatiquement.",
+      "currentLogo": "Logo actuel",
+      "currentCover": "Image de couverture actuelle",
+      "documentsTitle": "Documents de vérification",
+      "documentsHint": "Visibles uniquement par l’équipe de vérification."
+    },
+    "profileForm": {
+      "publicSection": "Informations publiques",
+      "publicHint": "Affichées sur votre vitrine et vos annonces.",
+      "name": "Nom de l’entreprise",
+      "description": "Présentation",
+      "descriptionHint": "Activité, matériel proposé, points forts (40 caractères minimum pour l’envoi en vérification).",
+      "city": "Ville",
+      "chooseCity": "Choisissez une ville",
+      "address": "Adresse",
+      "serviceArea": "Zone desservie",
+      "serviceAreaHint": "Ex. Casablanca et région, livraison jusqu’à 50 km.",
+      "categories": "Catégories",
+      "categoriesHint": "Choisissez jusqu’à 10 catégories principales.",
+      "publicPhone": "Téléphone public",
+      "whatsappPhone": "WhatsApp",
+      "phoneHint": "Format marocain, ex. 06 12 34 56 78.",
+      "publicEmail": "E-mail public",
+      "website": "Site web",
+      "rentalConditions": "Conditions générales de location",
+      "conditionsHint": "Caution, pièces demandées, assurance, retards… Affichées sur vos annonces.",
+      "hours": "Horaires d’ouverture",
+      "hoursHint": "Laissez vide les jours de fermeture.",
+      "days": {
+        "mon": "Lundi",
+        "tue": "Mardi",
+        "wed": "Mercredi",
+        "thu": "Jeudi",
+        "fri": "Vendredi",
+        "sat": "Samedi",
+        "sun": "Dimanche"
+      },
+      "opensAt": "Ouverture le {day}",
+      "closesAt": "Fermeture le {day}",
+      "privateSection": "Informations privées",
+      "privateHint": "Visibles uniquement par vous et l’équipe Just Rent It.",
+      "contactPersonName": "Personne de contact",
+      "professionalPhone": "Téléphone professionnel",
+      "professionalEmail": "E-mail professionnel",
+      "registrationNumber": "N° de registre de commerce ou ICE",
+      "registrationHint": "Facilite la vérification de votre entreprise.",
+      "optional": "facultatif",
+      "save": "Enregistrer"
+    },
+    "uploads": {
+      "logo": "Logo",
+      "cover": "Image de couverture",
+      "imageHint": "JPG, PNG ou WebP, 8 Mo max.",
+      "upload": "Envoyer",
+      "document": "Document",
+      "documentHint": "PDF, JPG ou PNG, 10 Mo max.",
+      "noDocuments": "Aucun document pour l’instant.",
+      "deleteDocument": "Supprimer {name}"
+    },
+    "products": {
+      "title": "Annonces",
+      "subtitle": "Votre catalogue de matériel.",
+      "new": "Nouvelle annonce",
+      "newTitle": "Nouvelle annonce",
+      "newSubtitle": "L’annonce est créée en brouillon. Vous pourrez ajouter des photos puis la publier.",
+      "cannotCreate": "Votre entreprise ne peut pas créer d’annonce dans son état actuel.",
+      "filterLabel": "Filtrer par statut",
+      "all": "Toutes",
+      "emptyTitle": "Aucune annonce",
+      "emptyBody": "Ajoutez votre premier matériel pour recevoir des demandes.",
+      "units": "{count, plural, one {# unité} other {# unités}}",
+      "backToList": "Toutes les annonces",
+      "createdTitle": "Brouillon créé",
+      "createdBody": "Ajoutez au moins une photo, puis publiez l’annonce.",
+      "detailsTitle": "Informations de l’annonce",
+      "editPublishedNote": "Cette annonce est publiée : vos modifications sont visibles immédiatement.",
+      "imagesTitle": "Photos",
+      "imagesHint": "La première photo est l’image principale.",
+      "statusTitle": "Statut",
+      "statusHint": "Une annonce publiée est visible par tous les visiteurs.",
+      "pendingReview": "En attente de validation par la modération.",
+      "rejectedTitle": "Annonce refusée",
+      "noTransitions": "Aucune action disponible pour le moment.",
+      "viewPublic": "Voir l’annonce publique"
+    },
+    "productForm": {
+      "basics": "Informations principales",
+      "title": "Titre",
+      "titleHint": "Ex. « Bétonnière électrique 160 L ».",
+      "description": "Description",
+      "descriptionHint": "Usage, état, accessoires fournis (20 caractères minimum).",
+      "category": "Catégorie",
+      "chooseCategory": "Choisissez une catégorie",
+      "city": "Ville",
+      "chooseCity": "Choisissez une ville",
+      "condition": "État",
+      "conditions": {
+        "new": "Neuf",
+        "like_new": "Comme neuf",
+        "good": "Bon état",
+        "fair": "État correct"
+      },
+      "optional": "facultatif",
+      "specs": "Caractéristiques",
+      "specsHint": "Elles permettent aux clients de filtrer les résultats.",
+      "yes": "Oui",
+      "no": "Non",
+      "pricing": "Prix",
+      "pricingHint": "En dirhams (MAD). Indiquez au moins un prix ou choisissez « sur devis ».",
+      "mode": {
+        "priced": "Prix affichés",
+        "pricedHint": "Le client voit vos tarifs et peut demander une réservation.",
+        "quote": "Sur devis",
+        "quoteHint": "Le client vous envoie une demande et vous proposez un prix."
+      },
+      "priceHour": "Prix par heure",
+      "priceDay": "Prix par jour",
+      "priceWeek": "Prix par semaine",
+      "deposit": "Caution indicative",
+      "depositHint": "Montant indicatif affiché sur l’annonce.",
+      "stock": "Stock",
+      "stockHint": "Le système bloque automatiquement les demandes au-delà de la quantité disponible.",
+      "totalQuantity": "Quantité totale",
+      "unavailableQuantity": "Quantité hors service",
+      "unavailableHint": "Unités en réparation ou indisponibles durablement.",
+      "minRentalHours": "Durée minimale (heures)",
+      "delivery": "Retrait et livraison",
+      "pickup": "Retrait sur place",
+      "deliveryInfo": "Informations de livraison",
+      "deliveryInfoHint": "Zones, délais, frais indicatifs.",
+      "rentalConditions": "Conditions de location",
+      "conditionsHint": "Spécifiques à ce matériel. Sinon, vos conditions générales s’appliquent.",
+      "terms": "Conditions",
+      "create": "Créer le brouillon",
+      "save": "Enregistrer"
+    },
+    "productActions": {
+      "draft": "Repasser en brouillon",
+      "pending_review": "Envoyer en vérification",
+      "published": "Publier",
+      "rejected": "Refuser",
+      "unpublished": "Dépublier",
+      "archived": "Archiver",
+      "archiveConfirm": "Archiver cette annonce ? Elle ne sera plus visible ni modifiable."
+    },
+    "images": {
+      "add": "Ajouter des photos",
+      "hint": "JPG, PNG ou WebP, 8 Mo max. par photo, {max} photos max.",
+      "alt": "Description de la photo",
+      "altHint": "Décrit la photo pour les personnes malvoyantes.",
+      "optional": "facultatif",
+      "upload": "Envoyer",
+      "uploading": "Envoi…",
+      "none": "Aucune photo pour l’instant.",
+      "cover": "Principale",
+      "up": "Monter la photo {n}",
+      "down": "Descendre la photo {n}",
+      "delete": "Supprimer la photo {n}"
+    },
+    "requests": {
+      "title": "Demandes",
+      "subtitle": "Demandes de réservation et de devis reçues.",
+      "filterLabel": "Filtrer les demandes",
+      "filters": {
+        "open": "À traiter",
+        "closed": "Clôturées",
+        "all": "Toutes"
+      },
+      "emptyTitle": "Aucune demande",
+      "emptyBody": "Les demandes de vos clients apparaîtront ici.",
+      "backToList": "Toutes les demandes",
+      "typeLabel": "Type",
+      "type": {
+        "reservation": "Réservation",
+        "quote": "Devis"
+      },
+      "deletedCustomer": "Client supprimé",
+      "receivedOn": "Reçue le",
+      "period": "Période",
+      "quantity": "Quantité",
+      "quantityN": "{count, plural, one {# unité} other {# unités}}",
+      "fulfillment": "Retrait / livraison",
+      "fulfillmentOptions": {
+        "either": "Indifférent",
+        "pickup": "Retrait",
+        "delivery": "Livraison"
+      },
+      "estimate": "Estimation",
+      "expiresAt": "Expire le",
+      "customerMessage": "Message du client",
+      "availability": "Disponibilité",
+      "availableUnits": "{count, plural, =0 {Aucune unité disponible} one {# unité disponible} other {# unités disponibles}} sur cette période",
+      "notEnough": "{count, plural, =0 {Aucune unité disponible} one {Seulement # unité disponible} other {Seulement # unités disponibles}}",
+      "notEnoughHint": "Le stock est insuffisant sur cette période : vous ne pouvez pas accepter la demande telle quelle. Proposez d’autres dates ou un devis.",
+      "respondTitle": "Répondre",
+      "respondHint": "Accepter confirme immédiatement la réservation et bloque le stock.",
+      "respondQuoteHint": "Envoyez un devis, ou demandez des précisions au client.",
+      "accept": "Accepter",
+      "acceptNote": "Le client est notifié et la réservation est confirmée.",
+      "reject": "Refuser",
+      "requestInfo": "Demander des précisions",
+      "note": "Message au client",
+      "noteHint": "Obligatoire pour un refus ou une demande de précisions.",
+      "optional": "facultatif",
+      "sendQuote": "Envoyer un devis",
+      "reviseQuote": "Envoyer un nouveau devis",
+      "quoteHint": "Le nouveau devis remplace le précédent. Le stock n’est bloqué qu’à l’acceptation.",
+      "quotes": "Devis envoyés",
+      "withdrawQuote": "Retirer le devis",
+      "withdrawConfirm": "Retirer ce devis ?",
+      "viewReservation": "Voir la réservation",
+      "openConversation": "Ouvrir la conversation"
+    },
+    "quoteForm": {
+      "start": "Début",
+      "end": "Fin",
+      "items": "Matériel",
+      "product": "Annonce",
+      "quantity": "Quantité",
+      "lineAmount": "Montant de la ligne (MAD)",
+      "lineAmountHint": "Montant total pour la période et la quantité.",
+      "addItem": "Ajouter un article",
+      "removeItem": "Retirer l’article",
+      "fees": "Frais",
+      "feeLabel": "Libellé",
+      "feeAmount": "Montant (MAD)",
+      "addFee": "Ajouter des frais",
+      "removeFee": "Retirer les frais",
+      "conditions": "Conditions",
+      "optional": "facultatif",
+      "validDays": "Validité (jours)",
+      "send": "Envoyer le devis"
+    },
+    "reservations": {
+      "title": "Réservations",
+      "subtitle": "Vos locations confirmées.",
+      "filterLabel": "Filtrer les réservations",
+      "scopes": {
+        "upcoming": "À venir",
+        "ongoing": "En cours",
+        "past": "Passées",
+        "cancelled": "Annulées",
+        "all": "Toutes"
+      },
+      "emptyTitle": "Aucune réservation",
+      "emptyBody": "Les réservations confirmées apparaîtront ici.",
+      "backToList": "Toutes les réservations",
+      "reservationN": "Réservation {reference}",
+      "deletedCustomer": "Client supprimé",
+      "period": "Période",
+      "fulfillment": "Retrait / livraison",
+      "fulfillmentOptions": {
+        "either": "À convenir",
+        "pickup": "Retrait",
+        "delivery": "Livraison"
+      },
+      "agreedTotal": "Total convenu",
+      "customerContact": "Contact du client",
+      "contactPrivacy": "À utiliser uniquement pour cette location (loi 09-08).",
+      "handedOverAt": "Remis le",
+      "returnedAt": "Rendu le",
+      "cancelledAt": "Annulée le",
+      "reason": "Motif",
+      "actionsTitle": "Suivi",
+      "actionsHint": "Enregistrez la remise puis le retour du matériel.",
+      "handover": "Matériel remis",
+      "return": "Matériel rendu",
+      "cancel": "Annuler la réservation",
+      "cancelConfirm": "Annuler cette réservation ? Le client sera prévenu et le stock libéré.",
+      "cancelReason": "Motif (communiqué au client)",
+      "customerReview": "Avis du client",
+      "manageReviews": "Gérer les avis",
+      "viewRequest": "Voir la demande",
+      "openConversation": "Ouvrir la conversation"
+    },
+    "calendar": {
+      "title": "Calendrier",
+      "subtitle": "Disponibilités de votre stock, réservations et indisponibilités.",
+      "gridTitle": "Disponibilités sur 14 jours",
+      "gridHint": "Unités disponibles par jour (au plus fort de la journée).",
+      "gridCaption": "Unités disponibles par annonce et par jour",
+      "cellTitle": "{available} disponible(s) sur {capacity}",
+      "product": "Annonce",
+      "previous": "Période précédente",
+      "next": "Période suivante",
+      "today": "Aujourd’hui",
+      "noProducts": "Aucune annonce pour l’instant.",
+      "agendaTitle": "Agenda",
+      "agendaHint": "Réservations et indisponibilités de la période.",
+      "noEntries": "Rien de prévu sur cette période.",
+      "reservation": "Réservation",
+      "kinds": {
+        "external_reservation": "Location hors plateforme",
+        "maintenance": "Maintenance",
+        "blocked": "Indisponible"
+      },
+      "blockTitle": "Ajouter une indisponibilité",
+      "blockSubtitle": "Bloquez du stock pour une location hors plateforme ou une maintenance.",
+      "blockHint": "Impossible si cela entre en conflit avec des réservations confirmées.",
+      "chooseProduct": "Choisissez une annonce",
+      "kind": "Type",
+      "start": "Début",
+      "end": "Fin",
+      "quantity": "Quantité",
+      "note": "Note interne",
+      "optional": "facultatif",
+      "addBlock": "Ajouter",
+      "removeBlock": "Supprimer l’indisponibilité",
+      "notApproved": "Le calendrier sera disponible une fois votre entreprise approuvée."
+    },
+    "reviews": {
+      "title": "Avis",
+      "subtitle": "Avis laissés par vos clients après une location.",
+      "emptyTitle": "Aucun avis",
+      "emptyBody": "Les clients peuvent laisser un avis après une location terminée.",
+      "formerCustomer": "Ancien client",
+      "response": "Votre réponse publique",
+      "responseHint": "Visible par tous. Restez courtois et factuel.",
+      "yourResponse": "Votre réponse",
+      "publishResponse": "Publier la réponse",
+      "report": "Signaler l’avis"
+    },
+    "analytics": {
+      "title": "Statistiques",
+      "subtitle": "Les 30 derniers jours.",
+      "views": "Vues",
+      "contacts": "Contacts",
+      "inquiries": "Demandes",
+      "reservations": "Réservations",
+      "responseRate": "Taux de réponse",
+      "responseRateHint": "Part des demandes traitées",
+      "dailyTitle": "Vues par jour",
+      "dailyHint": "Vues de vos annonces et de votre page.",
+      "chartLabel": "Graphique des vues par jour, {total} au total",
+      "day": "Jour",
+      "topTitle": "Annonces les plus vues",
+      "topHint": "Vues, contacts et demandes par annonce.",
+      "product": "Annonce",
+      "noData": "Pas encore de données.",
+      "methodology": "Les vues sont comptées une fois par visiteur et par jour, sans cookie et hors robots. Les visites de votre propre équipe ne sont pas comptées."
+    },
+    "subscription": {
+      "title": "Abonnement",
+      "subtitle": "Votre formule Just Rent It.",
+      "freeTitle": "Gratuit pendant le lancement",
+      "freeBody": "Toutes les fonctionnalités sont gratuites pendant la phase de lancement. Aucun paiement n’est demandé.",
+      "currentPlan": "Formule actuelle",
+      "noPlan": "Aucune formule attribuée."
+    }
+  },
+  "admin": {
+    "nav": {
+      "label": "Administration",
+      "dashboard": "Tableau de bord",
+      "businesses": "Entreprises",
+      "products": "Annonces",
+      "reports": "Signalements",
+      "reviews": "Avis",
+      "users": "Utilisateurs",
+      "reservations": "Réservations",
+      "categories": "Catégories",
+      "cities": "Villes",
+      "subscriptions": "Abonnements",
+      "audit": "Journal d’audit"
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "subtitle": "Indicateurs réels de la plateforme.",
+      "pendingBusinesses": "Entreprises à vérifier",
+      "pendingProducts": "Annonces à modérer",
+      "openReports": "Signalements ouverts",
+      "approvedBusinesses": "Entreprises approuvées",
+      "publishedProducts": "Annonces publiées",
+      "customers": "Clients",
+      "professionals": "{count, plural, =0 {aucun professionnel} one {# professionnel} other {# professionnels}}",
+      "activeUsers30": "Utilisateurs actifs (30 j)",
+      "requests30": "Demandes (30 j)",
+      "reservations30": "Réservations (30 j)",
+      "total": "{count} au total",
+      "conversion": "Conversion demande → réservation",
+      "conversionHint": "Sur les 30 derniers jours",
+      "byCity": "Annonces publiées par ville",
+      "byCategory": "Annonces publiées par catégorie",
+      "noData": "Pas encore de données.",
+      "definitions": "Utilisateurs actifs : connectés au moins une fois sur 30 jours. Conversion : réservations confirmées / demandes créées sur la période."
+    },
+    "businesses": {
+      "title": "Entreprises",
+      "subtitle": "Vérification et suivi des entreprises.",
+      "search": "Nom, e-mail ou ville",
+      "searchButton": "Rechercher",
+      "filterLabel": "Filtrer par statut",
+      "all": "Toutes",
+      "empty": "Aucune entreprise.",
+      "submitted": "Soumise le",
+      "backToList": "Toutes les entreprises",
+      "viewPublic": "Voir la page publique",
+      "publicInfo": "Informations publiques",
+      "privateInfo": "Informations privées",
+      "privateHint": "Confidentielles : ne pas partager.",
+      "name": "Nom",
+      "description": "Présentation",
+      "city": "Ville",
+      "address": "Adresse",
+      "serviceArea": "Zone desservie",
+      "categories": "Catégories",
+      "publicPhone": "Téléphone public",
+      "whatsapp": "WhatsApp",
+      "publicEmail": "E-mail public",
+      "website": "Site web",
+      "contactPerson": "Personne de contact",
+      "professionalPhone": "Téléphone professionnel",
+      "professionalEmail": "E-mail professionnel",
+      "registration": "Registre / ICE",
+      "members": "Membres",
+      "listings": "Annonces",
+      "documents": "Documents",
+      "documentsHint": "Liens de téléchargement temporaires (5 minutes). Chaque téléchargement est journalisé.",
+      "noDocuments": "Aucun document.",
+      "download": "Télécharger",
+      "history": "Historique",
+      "decision": "Décision",
+      "status": "Statut",
+      "newStatus": "Nouveau statut",
+      "note": "Note",
+      "noteHint": "Obligatoire pour un refus ou une suspension. Communiquée à l’entreprise.",
+      "apply": "Appliquer",
+      "verification": "Badge vérifiée",
+      "verificationHint": "À attribuer uniquement après contrôle des documents.",
+      "verified": "Vérifiée",
+      "verify": "Attribuer le badge",
+      "unverify": "Retirer le badge",
+      "subscription": "Abonnement",
+      "monetizationOff": "Monétisation désactivée : les abonnements n’ont aucun effet commercial.",
+      "plan": "Formule",
+      "subStatus": "Statut de l’abonnement",
+      "save": "Enregistrer"
+    },
+    "products": {
+      "title": "Annonces",
+      "subtitle": "Modération des annonces.",
+      "search": "Titre ou entreprise",
+      "searchButton": "Rechercher",
+      "filterLabel": "Filtrer par statut",
+      "all": "Toutes",
+      "empty": "Aucune annonce.",
+      "backToList": "Toutes les annonces",
+      "viewPublic": "Voir l’annonce publique",
+      "content": "Contenu",
+      "attributes": "Caractéristiques",
+      "pricing": "Prix",
+      "quoteOnly": "Sur devis uniquement",
+      "deposit": "Caution",
+      "quantity": "Quantité",
+      "outOfService": "{count} hors service",
+      "images": "{count, plural, =0 {Photos} one {Photos (#)} other {Photos (#)}}",
+      "noImages": "Aucune photo.",
+      "moderation": "Modération",
+      "moderationHint": "Le refus et la dépublication nécessitent une note communiquée à l’entreprise.",
+      "lastNote": "Dernière note",
+      "note": "Note",
+      "noteHint": "Expliquez ce qui doit être corrigé.",
+      "approve": "Approuver et publier",
+      "reject": "Refuser",
+      "unpublish": "Dépublier",
+      "noAction": "Aucune action de modération pour ce statut."
+    },
+    "reports": {
+      "title": "Signalements",
+      "subtitle": "Contenus et comportements signalés.",
+      "filterLabel": "Filtrer par statut",
+      "filters": {
+        "active": "À traiter",
+        "open": "Ouverts",
+        "in_review": "En cours",
+        "resolved": "Résolus",
+        "dismissed": "Classés"
+      },
+      "targets": {
+        "product": "Annonce",
+        "business": "Entreprise",
+        "review": "Avis",
+        "conversation": "Conversation",
+        "user": "Utilisateur"
+      },
+      "reasons": {
+        "fraud": "Fraude ou arnaque",
+        "inappropriate": "Contenu inapproprié",
+        "spam": "Spam",
+        "misleading": "Informations trompeuses",
+        "harassment": "Harcèlement",
+        "safety": "Danger ou sécurité",
+        "other": "Autre"
+      },
+      "empty": "Aucun signalement.",
+      "backToList": "Tous les signalements",
+      "target": "Élément signalé",
+      "targetGone": "Élément supprimé",
+      "noDetails": "Aucun détail fourni.",
+      "conversation": "Conversation signalée",
+      "conversationHint": "La lecture de la conversation est journalisée. N’ouvrez-la que si nécessaire.",
+      "openConversation": "Lire la conversation",
+      "auditedNotice": "Accès journalisé : votre consultation de cette conversation est enregistrée.",
+      "system": "Système",
+      "hide": "Masquer",
+      "unhide": "Rétablir",
+      "decision": "Traitement",
+      "newStatus": "Nouveau statut",
+      "note": "Note",
+      "moderatorNote": "Note de modération",
+      "apply": "Appliquer"
+    },
+    "reviews": {
+      "title": "Avis",
+      "subtitle": "Modération des avis clients.",
+      "filterLabel": "Filtrer par statut",
+      "filters": {
+        "all": "Tous",
+        "published": "Publiés",
+        "hidden": "Masqués"
+      },
+      "empty": "Aucun avis.",
+      "note": "Note de modération",
+      "hide": "Masquer",
+      "restore": "Rétablir"
+    },
+    "users": {
+      "title": "Utilisateurs",
+      "subtitle": "Comptes clients et professionnels.",
+      "search": "Nom ou e-mail",
+      "searchButton": "Rechercher",
+      "empty": "Aucun utilisateur.",
+      "deleted": "Compte supprimé",
+      "types": {
+        "customer": "Client",
+        "professional": "Professionnel"
+      },
+      "emailVerified": "E-mail confirmé",
+      "emailNotVerified": "E-mail non confirmé",
+      "twoFactorOn": "2FA activée",
+      "twoFactorOff": "2FA désactivée",
+      "suspended": "Suspendu",
+      "reason": "Motif",
+      "suspend": "Suspendre",
+      "suspendConfirm": "Suspendre ce compte ? Ses sessions seront révoquées.",
+      "reactivate": "Réactiver"
+    },
+    "reservations": {
+      "title": "Réservations",
+      "subtitle": "Recherche par référence pour le traitement des litiges.",
+      "reference": "Référence",
+      "find": "Rechercher",
+      "notFound": "Aucune réservation avec cette référence.",
+      "reason": "Motif de l’annulation",
+      "cancel": "Annuler la réservation",
+      "cancelConfirm": "Annuler cette réservation ? Le client et l’entreprise seront notifiés."
+    },
+    "reference": {
+      "categoriesTitle": "Catégories",
+      "categoriesSubtitle": "Arborescence des catégories et caractéristiques filtrables.",
+      "newCategory": "Nouvelle catégorie",
+      "editCategory": "Modifier la catégorie",
+      "backToCategories": "Toutes les catégories",
+      "listingsN": "{count, plural, =0 {aucune annonce} one {# annonce} other {# annonces}}",
+      "inactive": "inactive",
+      "slug": "Identifiant d’URL",
+      "parent": "Catégorie parente",
+      "root": "Aucune (catégorie principale)",
+      "icon": "Icône",
+      "nameFr": "Nom (FR)",
+      "nameAr": "Nom (AR)",
+      "nameEn": "Nom (EN)",
+      "descriptionFr": "Description (FR)",
+      "descriptionAr": "Description (AR)",
+      "descriptionEn": "Description (EN)",
+      "sortOrder": "Ordre",
+      "active": "Active",
+      "save": "Enregistrer",
+      "create": "Créer",
+      "attributes": "Caractéristiques",
+      "attributesHint": "Champs proposés aux entreprises et filtres de recherche. Les sous-catégories héritent des caractéristiques de leur parent.",
+      "newAttribute": "Nouvelle caractéristique",
+      "key": "Clé",
+      "keyHint": "Lettres minuscules, chiffres et _ (non modifiable ensuite).",
+      "type": "Type",
+      "types": {
+        "text": "Texte",
+        "number": "Nombre",
+        "boolean": "Oui / non",
+        "select": "Liste de choix"
+      },
+      "unit": "Unité",
+      "labelFr": "Libellé (FR)",
+      "labelAr": "Libellé (AR)",
+      "labelEn": "Libellé (EN)",
+      "options": "Options",
+      "optionsHint": "Une option par ligne : valeur|libellé FR|libellé AR|libellé EN",
+      "required": "Obligatoire",
+      "filterable": "Filtrable",
+      "citiesTitle": "Villes",
+      "citiesSubtitle": "Villes proposées aux entreprises et dans la recherche.",
+      "newCity": "Nouvelle ville",
+      "region": "Région",
+      "plansTitle": "Abonnements",
+      "plansSubtitle": "Formules et abonnements des entreprises.",
+      "monetizationOff": "Monétisation désactivée (FEATURE_MONETIZATION=false) : les formules sont configurables mais aucune limite ni facturation n’est appliquée.",
+      "default": "par défaut",
+      "newPlan": "Nouvelle formule",
+      "code": "Code",
+      "price": "Prix (MAD)",
+      "priceHint": "Vide = gratuit.",
+      "interval": "Périodicité",
+      "month": "Mensuelle",
+      "year": "Annuelle",
+      "trialDays": "Jours d’essai",
+      "maxProducts": "Annonces publiées max.",
+      "maxProductsHint": "Vide = illimité.",
+      "featured": "Mise en avant",
+      "businessSubscriptions": "Abonnements des entreprises",
+      "noSubscriptions": "Aucun abonnement."
+    },
+    "audit": {
+      "title": "Journal d’audit",
+      "subtitle": "Actions sensibles enregistrées (lecture seule, non modifiable).",
+      "targetType": "Type de cible",
+      "allTypes": "Tous les types",
+      "action": "Action",
+      "filter": "Filtrer",
+      "when": "Date",
+      "actor": "Auteur",
+      "target": "Cible",
+      "details": "Détails",
+      "empty": "Aucune entrée."
+    }
+  },
+  "email": {
+    "footer": "Vous recevez cet e-mail car vous avez un compte Just Rent It. Gérez vos préférences de notification depuis votre espace.",
+    "verifyEmail": {
+      "subject": "Confirmez votre adresse e-mail",
+      "body": "Bienvenue sur Just Rent It ! Cliquez sur le bouton ci-dessous pour confirmer votre adresse. Le lien est valable 24 heures. Si vous n’êtes pas à l’origine de cette inscription, ignorez cet e-mail.",
+      "cta": "Confirmer mon adresse"
+    },
+    "resetPassword": {
+      "subject": "Réinitialisation de votre mot de passe",
+      "body": "Une demande de réinitialisation du mot de passe a été faite pour votre compte. Le lien est valable 1 heure. Si vous n’êtes pas à l’origine de cette demande, ignorez cet e-mail : votre mot de passe reste inchangé.",
+      "cta": "Choisir un nouveau mot de passe"
+    },
+    "existingAccountSignUp": {
+      "subject": "Tentative d’inscription avec votre adresse",
+      "body": "Quelqu’un a essayé de créer un compte avec votre adresse e-mail, qui est déjà associée à un compte Just Rent It. Si c’était vous, connectez-vous ou réinitialisez votre mot de passe.",
+      "cta": "Se connecter"
+    },
+    "businessApproved": {
+      "subject": "Votre entreprise est approuvée",
+      "body": "Bonne nouvelle : {businessName} est approuvée sur Just Rent It. Vous pouvez dès maintenant publier vos annonces.",
+      "cta": "Accéder à mon espace"
+    },
+    "businessRejected": {
+      "subject": "Votre dossier nécessite des corrections",
+      "body": "Le dossier de {businessName} n’a pas pu être approuvé. Consultez le motif dans votre espace, corrigez-le puis soumettez à nouveau.",
+      "cta": "Voir le motif"
+    },
+    "businessSuspended": {
+      "subject": "Votre entreprise est suspendue",
+      "body": "{businessName} a été suspendue et ses annonces ne sont plus visibles. Consultez votre espace pour plus d’informations.",
+      "cta": "Accéder à mon espace"
+    },
+    "productRejected": {
+      "subject": "Votre annonce a été refusée ou dépubliée",
+      "body": "Votre annonce « {productTitle} » n’est pas visible. Consultez la note de modération et corrigez l’annonce.",
+      "cta": "Voir l’annonce"
+    },
+    "newRequest": {
+      "subject": "Nouvelle demande {reference}",
+      "body": "Vous avez reçu une nouvelle demande pour « {productTitle} ». Répondez rapidement pour améliorer votre taux de réponse.",
+      "cta": "Voir la demande"
+    },
+    "requestUpdate": {
+      "subject": "Mise à jour de votre demande {reference}",
+      "body": "L’entreprise a répondu à votre demande {reference}. Consultez sa réponse dans votre espace.",
+      "cta": "Voir la demande"
+    },
+    "newQuote": {
+      "subject": "Nouveau devis {reference}",
+      "body": "{businessName} vous a envoyé un devis. Consultez-le et acceptez-le avant sa date d’expiration.",
+      "cta": "Voir le devis"
+    },
+    "quoteAccepted": {
+      "subject": "Devis {reference} accepté",
+      "body": "Le client a accepté votre devis {reference}. La réservation {reservationReference} est confirmée et le stock est bloqué.",
+      "cta": "Voir la réservation"
+    },
+    "quoteDeclined": {
+      "subject": "Devis {reference} refusé",
+      "body": "Le client a refusé votre devis {reference}.",
+      "cta": "Voir la demande"
+    },
+    "reservationConfirmed": {
+      "subject": "Réservation {reference} confirmée",
+      "body": "{businessName} a confirmé votre réservation. Contactez l’entreprise pour organiser le retrait ou la livraison. Le paiement se fait directement auprès d’elle.",
+      "cta": "Voir la réservation"
+    },
+    "reservationCancelled": {
+      "subject": "Réservation {reference} annulée",
+      "body": "La réservation {reference} a été annulée. Consultez le détail dans votre espace.",
+      "cta": "Voir la réservation"
+    },
+    "reservationReminder": {
+      "subject": "Rappel : réservation {reference}",
+      "body": "Votre réservation {reference} commence bientôt. Vérifiez les détails du retrait ou de la livraison.",
+      "cta": "Voir la réservation"
+    },
+    "newMessage": {
+      "subject": "Nouveau message sur Just Rent It",
+      "body": "Vous avez reçu un nouveau message. Pour votre sécurité, son contenu n’est pas inclus dans cet e-mail.",
+      "cta": "Lire le message"
+    },
+    "reviewInvitation": {
+      "subject": "Comment s’est passée votre location ?",
+      "body": "Votre location {reference} est terminée. Laissez un avis pour aider les autres clients.",
+      "cta": "Laisser un avis"
+    }
+  }
+}

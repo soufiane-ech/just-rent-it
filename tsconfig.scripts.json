@@ -1,0 +1,11 @@
+{
+  // Used ONLY by CLI scripts that import server modules (npm run db:seed:dev).
+  // Maps the `server-only` marker to an empty module, as vitest.config.mts does for tests.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"],
+      "server-only": ["./scripts/support/server-only.ts"]
+    }
+  }
+}

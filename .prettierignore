@@ -1,0 +1,9 @@
+node_modules
+.next
+storage
+.local
+drizzle
+historical
+just-rent-it
+playwright-report
+test-results

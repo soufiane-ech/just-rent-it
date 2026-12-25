@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# testing
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# environment — never commit real secrets
+.env
+.env.*
+!.env.example
+
+# local runtime data (uploaded media, private documents, dev mail outbox, local postgres cluster)
+storage/
+.local/
+
+# logs
+*.log
+npm-debug.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+
+# Nested, unrelated empty repository created before this project
+just-rent-it/

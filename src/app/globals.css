@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/*
+ * Just Rent It design tokens — direction "Atlas Loop" (see docs/DESIGN_SYSTEM.md).
+ * Deep teal ink for trust, terracotta for action, warm sand neutrals for a local, calm canvas.
+ * All text/background pairs used in the UI meet WCAG 2.2 AA (4.5:1 for body text).
+ */
+@theme {
+  --color-ink-950: #071f1c;
+  --color-ink-900: #0a3530;
+  --color-ink-800: #0f4c45; /* brand primary */
+  --color-ink-700: #145e55;
+  --color-ink-600: #1b7569;
+  --color-ink-100: #dcebe7;
+  --color-ink-50: #eef6f4;
+
+  --color-clay-700: #a8481c;
+  --color-clay-600: #bf5322; /* accent on light backgrounds (AA with white text) */
+  --color-clay-500: #d9622b; /* brand accent (logo, highlights) */
+  --color-clay-100: #f9e3d7;
+  --color-clay-50: #fdf3ed;
+
+  --color-leaf-700: #23704a;
+  --color-leaf-600: #2f8f5b;
+  --color-leaf-100: #dcf1e4;
+
+  --color-sand-50: #fbfaf7;
+  --color-sand-100: #f6f3ee; /* page background */
+  --color-sand-200: #ede8df;
+  --color-sand-300: #e4ded3; /* borders */
+  --color-sand-400: #cfc6b7;
+
+  --color-text: #14231f;
+  --color-text-muted: #51605b; /* 6.6:1 on white */
+  --color-text-subtle: #6b7873;
+
+  --color-danger-700: #a3301f;
+  --color-danger-600: #c2412d;
+  --color-danger-50: #fdecea;
+  --color-warning-700: #8a5a12;
+  --color-warning-50: #fdf5e6;
+  --color-info-700: #1f5b98;
+  --color-info-50: #ebf3fb;
+
+  --font-sans: var(--font-latin), ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-arabic: var(--font-arabic-face), var(--font-latin), "Segoe UI", Tahoma, sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+
+  --shadow-card: 0 1px 2px rgb(20 35 31 / 0.06), 0 1px 1px rgb(20 35 31 / 0.04);
+  --shadow-raised: 0 8px 24px -8px rgb(20 35 31 / 0.18), 0 2px 6px rgb(20 35 31 / 0.06);
+  --shadow-focus: 0 0 0 3px rgb(217 98 43 / 0.35);
+
+  --breakpoint-xs: 23rem;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  html[lang="ar"] body {
+    font-family: var(--font-arabic);
+    line-height: 1.7;
+  }
+  body {
+    background: var(--color-sand-100);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+  ::selection {
+    background: var(--color-clay-100);
+  }
+  /* Visible, consistent focus indicator for keyboard users (WCAG 2.4.7 / 2.4.11). */
+  :focus-visible {
+    outline: 2px solid var(--color-clay-600);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  [dir="rtl"] .rtl-flip {
+    transform: scaleX(-1);
+  }
+  h1, h2, h3, h4 {
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+  }
+  html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 {
+    letter-spacing: 0;
+    line-height: 1.4;
+  }
+  input, select, textarea, button {
+    font: inherit;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  @media (width >= 48rem) {
+    padding-inline: 1.5rem;
+  }
+}
+
+@utility skeleton {
+  background: linear-gradient(90deg, var(--color-sand-200) 25%, var(--color-sand-100) 37%, var(--color-sand-200) 63%);
+  background-size: 400% 100%;
+  animation: jri-shimmer 1.4s ease infinite;
+}
+
+@keyframes jri-shimmer {
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
